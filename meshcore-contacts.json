@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-13T18:05:03.133445Z",
+  "updated": "2026-12-13T18:15:12.315073Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -63,6 +63,17 @@
       "lastAdvert": "2026-12-14T08:50:48Z",
       "lastModified": "2026-12-13T04:54:10Z",
       "mapLat": 40.0,
+      "mapLon": -86.1,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "IN.HAM.Noblesville West",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-13T18:13:48Z",
+      "lastModified": "2026-12-13T18:13:57Z",
+      "mapLat": 40.1,
       "mapLon": -86.1,
       "mapLocation": "Approximate"
     },
@@ -141,17 +152,6 @@
       "route": "Flood",
       "lastAdvert": "2026-12-13T07:41:16Z",
       "lastModified": "2026-12-13T07:39:55Z"
-    },
-    {
-      "name": "IN.HAM.Noblesville West",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2026-12-13T06:13:48Z",
-      "lastModified": "2026-12-13T06:13:54Z",
-      "mapLat": 40.1,
-      "mapLon": -86.1,
-      "mapLocation": "Approximate"
     },
     {
       "name": "JMLC-1",
