@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-13T17:44:40.926541Z",
+  "updated": "2026-12-13T18:05:03.133445Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -13,11 +13,11 @@
     "exactCoordinatesPublished": false
   },
   "summary": {
-    "contacts": 36,
-    "companions": 8,
+    "contacts": 37,
+    "companions": 9,
     "repeaters": 25,
     "roomServers": 3,
-    "floodRoutes": 36,
+    "floodRoutes": 37,
     "learnedPaths": 0,
     "positionedContacts": 27
   },
@@ -65,6 +65,14 @@
       "mapLat": 40.0,
       "mapLon": -86.1,
       "mapLocation": "Approximate"
+    },
+    {
+      "name": "Wired_T9",
+      "type": "Companion",
+      "typeCode": 1,
+      "route": "Flood",
+      "lastAdvert": "2026-12-13T18:03:18Z",
+      "lastModified": "2026-12-13T18:03:23Z"
     },
     {
       "name": "IN.HAM.N9ZK_Noblesville",
