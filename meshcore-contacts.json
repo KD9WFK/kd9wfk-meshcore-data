@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-13T17:19:21.776758Z",
+  "updated": "2026-12-13T17:44:40.926541Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -13,13 +13,13 @@
     "exactCoordinatesPublished": false
   },
   "summary": {
-    "contacts": 35,
+    "contacts": 36,
     "companions": 8,
     "repeaters": 25,
-    "roomServers": 2,
-    "floodRoutes": 35,
+    "roomServers": 3,
+    "floodRoutes": 36,
     "learnedPaths": 0,
-    "positionedContacts": 26
+    "positionedContacts": 27
   },
   "contacts": [
     {
@@ -337,6 +337,17 @@
       "lastModified": "2026-10-09T06:32:46Z",
       "mapLat": 41.9,
       "mapLon": -87.6,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "MORSE Room Serv.Observe",
+      "type": "Room Server",
+      "typeCode": 3,
+      "route": "Flood",
+      "lastAdvert": "2026-03-02T00:00:05Z",
+      "lastModified": "2026-12-13T17:31:32Z",
+      "mapLat": 40.1,
+      "mapLon": -86.0,
       "mapLocation": "Approximate"
     },
     {
