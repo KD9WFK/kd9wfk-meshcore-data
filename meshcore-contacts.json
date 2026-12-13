@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-13T18:15:12.315073Z",
+  "updated": "2026-12-13T18:55:53.698147Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -31,6 +31,17 @@
       "lastModified": "2026-12-12T21:49:54Z",
       "mapLat": 40.0,
       "mapLon": -86.1,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "IN.HAM.NoblesvilleSouth",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-14T22:46:33Z",
+      "lastModified": "2026-12-13T18:50:16Z",
+      "mapLat": 40.0,
+      "mapLon": -86.0,
       "mapLocation": "Approximate"
     },
     {
@@ -195,17 +206,6 @@
       "route": "Flood",
       "lastAdvert": "2026-11-09T19:06:10Z",
       "lastModified": "2026-11-09T19:06:18Z"
-    },
-    {
-      "name": "IN.HAM.NoblesvilleSouth",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2026-11-06T23:43:48Z",
-      "lastModified": "2026-11-06T23:44:18Z",
-      "mapLat": 40.0,
-      "mapLon": -86.0,
-      "mapLocation": "Approximate"
     },
     {
       "name": "BLANCA Repeater",
@@ -385,8 +385,8 @@
       "type": "Repeater",
       "typeCode": 2,
       "route": "Flood",
-      "lastAdvert": "2024-05-16T10:52:35Z",
-      "lastModified": "2026-12-13T15:46:01Z",
+      "lastAdvert": "2024-05-16T13:52:35Z",
+      "lastModified": "2026-12-13T18:46:00Z",
       "mapLat": 40.0,
       "mapLon": -86.1,
       "mapLocation": "Approximate"
