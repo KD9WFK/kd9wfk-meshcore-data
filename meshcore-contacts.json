@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-13T15:48:13.697262Z",
+  "updated": "2026-12-13T15:58:22.653166Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -13,11 +13,11 @@
     "exactCoordinatesPublished": false
   },
   "summary": {
-    "contacts": 33,
+    "contacts": 34,
     "companions": 8,
-    "repeaters": 23,
+    "repeaters": 24,
     "roomServers": 2,
-    "floodRoutes": 33,
+    "floodRoutes": 34,
     "learnedPaths": 0,
     "positionedContacts": 25
   },
@@ -65,6 +65,14 @@
       "mapLat": 40.0,
       "mapLon": -86.1,
       "mapLocation": "Approximate"
+    },
+    {
+      "name": "KM06-helv4",
+      "type": "Companion",
+      "typeCode": 1,
+      "route": "Flood",
+      "lastAdvert": "2026-12-13T15:47:16Z",
+      "lastModified": "2026-12-13T15:51:20Z"
     },
     {
       "name": "indianaiot.com",
@@ -332,14 +340,6 @@
       "mapLocation": "Approximate"
     },
     {
-      "name": "KM06-helv4",
-      "type": "Companion",
-      "typeCode": 1,
-      "route": "Flood",
-      "lastAdvert": "2026-09-23T00:33:48Z",
-      "lastModified": "2026-12-13T15:45:42Z"
-    },
-    {
       "name": "IN.HAM.161/HazelDell",
       "type": "Repeater",
       "typeCode": 2,
@@ -360,6 +360,14 @@
       "mapLat": 40.0,
       "mapLon": -86.1,
       "mapLocation": "Approximate"
+    },
+    {
+      "name": "Carpeater-KM07",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2024-05-15T12:11:19Z",
+      "lastModified": "2026-12-13T15:55:00Z"
     }
   ]
 }
