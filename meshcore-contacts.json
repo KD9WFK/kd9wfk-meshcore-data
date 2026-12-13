@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-13T15:27:48.171162Z",
+  "updated": "2026-12-13T15:32:55.398868Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -13,11 +13,11 @@
     "exactCoordinatesPublished": false
   },
   "summary": {
-    "contacts": 32,
-    "companions": 7,
+    "contacts": 33,
+    "companions": 8,
     "repeaters": 23,
     "roomServers": 2,
-    "floodRoutes": 32,
+    "floodRoutes": 33,
     "learnedPaths": 0,
     "positionedContacts": 25
   },
@@ -330,6 +330,14 @@
       "mapLat": 41.9,
       "mapLon": -87.6,
       "mapLocation": "Approximate"
+    },
+    {
+      "name": "KM06-helv4",
+      "type": "Companion",
+      "typeCode": 1,
+      "route": "Flood",
+      "lastAdvert": "2026-09-23T00:24:01Z",
+      "lastModified": "2026-12-13T15:30:56Z"
     },
     {
       "name": "IN.HAM.161/HazelDell",
