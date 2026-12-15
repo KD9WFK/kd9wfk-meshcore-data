@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-15T17:50:51.877788Z",
+  "updated": "2026-12-15T21:17:38.307743Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -13,15 +13,34 @@
     "exactCoordinatesPublished": false
   },
   "summary": {
-    "contacts": 37,
-    "companions": 9,
+    "contacts": 38,
+    "companions": 10,
     "repeaters": 25,
     "roomServers": 3,
-    "floodRoutes": 37,
+    "floodRoutes": 38,
     "learnedPaths": 0,
     "positionedContacts": 27
   },
   "contacts": [
+    {
+      "name": "WFLD-SE-QUAD-1",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-17T00:06:03Z",
+      "lastModified": "2026-12-15T20:06:45Z",
+      "mapLat": 40.0,
+      "mapLon": -86.1,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "Millsusaf.T096",
+      "type": "Companion",
+      "typeCode": 1,
+      "route": "Flood",
+      "lastAdvert": "2026-12-17T00:04:00Z",
+      "lastModified": "2026-12-15T20:07:11Z"
+    },
     {
       "name": "IN.HAM.NoblesvilleSouth",
       "type": "Repeater",
@@ -34,12 +53,45 @@
       "mapLocation": "Approximate"
     },
     {
+      "name": "Wayward Patriot",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-15T20:26:42Z",
+      "lastModified": "2026-12-15T20:26:37Z",
+      "mapLat": 40.0,
+      "mapLon": -86.0,
+      "mapLocation": "Approximate"
+    },
+    {
       "name": "IN.HAM.N9ZK_Noblesville",
       "type": "Repeater",
       "typeCode": 2,
       "route": "Flood",
-      "lastAdvert": "2026-12-15T17:15:51Z",
-      "lastModified": "2026-12-15T17:15:57Z",
+      "lastAdvert": "2026-12-15T20:15:54Z",
+      "lastModified": "2026-12-15T20:15:57Z",
+      "mapLat": 40.0,
+      "mapLon": -86.1,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "indianaiot.com",
+      "type": "Room Server",
+      "typeCode": 3,
+      "route": "Flood",
+      "lastAdvert": "2026-12-15T20:08:55Z",
+      "lastModified": "2026-12-15T20:09:09Z",
+      "mapLat": 40.0,
+      "mapLon": -86.0,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "IN.HAM.161&Carey 1w",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-15T19:45:23Z",
+      "lastModified": "2026-12-15T19:45:13Z",
       "mapLat": 40.0,
       "mapLon": -86.1,
       "mapLocation": "Approximate"
@@ -64,17 +116,6 @@
       "mapLocation": "Approximate"
     },
     {
-      "name": "WFLD-SE-QUAD-1",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2026-12-14T15:06:03Z",
-      "lastModified": "2026-12-13T11:06:48Z",
-      "mapLat": 40.0,
-      "mapLon": -86.1,
-      "mapLocation": "Approximate"
-    },
-    {
       "name": "IN.HAM.MORSE_SOUTH",
       "type": "Repeater",
       "typeCode": 2,
@@ -94,28 +135,6 @@
       "lastModified": "2026-12-13T04:54:10Z",
       "mapLat": 40.0,
       "mapLon": -86.1,
-      "mapLocation": "Approximate"
-    },
-    {
-      "name": "IN.HAM.161&Carey 1w",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2026-12-13T19:45:23Z",
-      "lastModified": "2026-12-13T19:45:15Z",
-      "mapLat": 40.0,
-      "mapLon": -86.1,
-      "mapLocation": "Approximate"
-    },
-    {
-      "name": "indianaiot.com",
-      "type": "Room Server",
-      "typeCode": 3,
-      "route": "Flood",
-      "lastAdvert": "2026-12-13T19:07:43Z",
-      "lastModified": "2026-12-13T19:07:59Z",
-      "mapLat": 40.0,
-      "mapLon": -86.0,
       "mapLocation": "Approximate"
     },
     {
@@ -187,17 +206,6 @@
       "route": "Flood",
       "lastAdvert": "2026-12-12T22:26:46Z",
       "lastModified": "2026-12-12T22:26:48Z"
-    },
-    {
-      "name": "Wayward Patriot",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2026-12-12T20:26:42Z",
-      "lastModified": "2026-12-12T20:26:40Z",
-      "mapLat": 40.0,
-      "mapLon": -86.0,
-      "mapLocation": "Approximate"
     },
     {
       "name": "N9DAM TDECK",
