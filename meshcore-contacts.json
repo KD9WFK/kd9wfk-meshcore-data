@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-15T16:34:25.254113Z",
+  "updated": "2026-12-15T17:25:20.334514Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -22,6 +22,17 @@
     "positionedContacts": 27
   },
   "contacts": [
+    {
+      "name": "IN.HAM.N9ZK_Noblesville",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-15T17:15:51Z",
+      "lastModified": "2026-12-15T17:15:57Z",
+      "mapLat": 40.0,
+      "mapLon": -86.1,
+      "mapLocation": "Approximate"
+    },
     {
       "name": "LoRaX",
       "type": "Companion",
@@ -125,17 +136,6 @@
       "route": "Flood",
       "lastAdvert": "2026-12-13T18:03:18Z",
       "lastModified": "2026-12-13T18:03:23Z"
-    },
-    {
-      "name": "IN.HAM.N9ZK_Noblesville",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2026-12-13T17:14:57Z",
-      "lastModified": "2026-12-13T17:15:00Z",
-      "mapLat": 40.0,
-      "mapLon": -86.1,
-      "mapLocation": "Approximate"
     },
     {
       "name": "KM06-helv4",
