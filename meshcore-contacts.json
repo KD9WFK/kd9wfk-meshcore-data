@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-15T17:25:20.334514Z",
+  "updated": "2026-12-15T17:50:51.877788Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -22,6 +22,17 @@
     "positionedContacts": 27
   },
   "contacts": [
+    {
+      "name": "IN.HAM.NoblesvilleSouth",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T21:46:33Z",
+      "lastModified": "2026-12-15T17:50:20Z",
+      "mapLat": 40.0,
+      "mapLon": -86.0,
+      "mapLocation": "Approximate"
+    },
     {
       "name": "IN.HAM.N9ZK_Noblesville",
       "type": "Repeater",
@@ -50,17 +61,6 @@
       "lastModified": "2026-12-12T21:49:54Z",
       "mapLat": 40.0,
       "mapLon": -86.1,
-      "mapLocation": "Approximate"
-    },
-    {
-      "name": "IN.HAM.NoblesvilleSouth",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2026-12-14T22:46:33Z",
-      "lastModified": "2026-12-13T18:50:16Z",
-      "mapLat": 40.0,
-      "mapLon": -86.0,
       "mapLocation": "Approximate"
     },
     {
