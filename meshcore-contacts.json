@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-13T19:46:47.202862Z",
+  "updated": "2026-12-15T16:34:25.254113Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -22,6 +22,14 @@
     "positionedContacts": 27
   },
   "contacts": [
+    {
+      "name": "LoRaX",
+      "type": "Companion",
+      "typeCode": 1,
+      "route": "Flood",
+      "lastAdvert": "2026-12-15T16:17:04Z",
+      "lastModified": "2026-12-15T16:17:08Z"
+    },
     {
       "name": "IN.HAM.146/Gray",
       "type": "Repeater",
@@ -136,14 +144,6 @@
       "route": "Flood",
       "lastAdvert": "2026-12-13T15:47:16Z",
       "lastModified": "2026-12-13T15:51:20Z"
-    },
-    {
-      "name": "LoRaX",
-      "type": "Companion",
-      "typeCode": 1,
-      "route": "Flood",
-      "lastAdvert": "2026-12-13T14:12:13Z",
-      "lastModified": "2026-12-13T14:12:18Z"
     },
     {
       "name": "in.mrn.hoop.ButlerTark",
@@ -385,8 +385,8 @@
       "type": "Repeater",
       "typeCode": 2,
       "route": "Flood",
-      "lastAdvert": "2024-05-16T13:52:35Z",
-      "lastModified": "2026-12-13T18:46:00Z",
+      "lastAdvert": "2024-05-17T01:52:35Z",
+      "lastModified": "2026-12-15T15:30:07Z",
       "mapLat": 40.0,
       "mapLon": -86.1,
       "mapLocation": "Approximate"
