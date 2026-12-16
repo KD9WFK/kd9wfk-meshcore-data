@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-16T08:56:31.339338Z",
+  "updated": "2026-12-16T09:11:52.472806Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -13,13 +13,13 @@
     "exactCoordinatesPublished": false
   },
   "summary": {
-    "contacts": 46,
+    "contacts": 47,
     "companions": 14,
-    "repeaters": 28,
+    "repeaters": 29,
     "roomServers": 4,
-    "floodRoutes": 46,
+    "floodRoutes": 47,
     "learnedPaths": 0,
-    "positionedContacts": 33
+    "positionedContacts": 34
   },
   "contacts": [
     {
@@ -50,6 +50,17 @@
       "lastModified": "2026-12-15T17:50:20Z",
       "mapLat": 40.0,
       "mapLon": -86.0,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "IL.UIUC Mt.Illini",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T09:09:41Z",
+      "lastModified": "2026-12-16T09:10:01Z",
+      "mapLat": 40.1,
+      "mapLon": -88.2,
       "mapLocation": "Approximate"
     },
     {
