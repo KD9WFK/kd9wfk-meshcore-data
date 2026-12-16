@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-16T10:28:33.227633Z",
+  "updated": "2026-12-16T10:33:41.532570Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -13,13 +13,13 @@
     "exactCoordinatesPublished": false
   },
   "summary": {
-    "contacts": 52,
+    "contacts": 53,
     "companions": 15,
-    "repeaters": 33,
+    "repeaters": 34,
     "roomServers": 4,
-    "floodRoutes": 52,
+    "floodRoutes": 53,
     "learnedPaths": 0,
-    "positionedContacts": 38
+    "positionedContacts": 39
   },
   "contacts": [
     {
@@ -521,6 +521,17 @@
       "route": "Flood",
       "lastAdvert": "2024-05-29T03:52:32Z",
       "lastModified": "2026-12-16T09:26:50Z"
+    },
+    {
+      "name": "IN.PUT.N9BUD-GREENCASTL",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2024-05-18T01:52:32Z",
+      "lastModified": "2026-12-16T10:31:04Z",
+      "mapLat": 39.6,
+      "mapLon": -86.8,
+      "mapLocation": "Approximate"
     },
     {
       "name": "IN.HAM.116/ELLER",
