@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-16T07:55:10.362566Z",
+  "updated": "2026-12-16T08:15:33.612230Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -13,13 +13,13 @@
     "exactCoordinatesPublished": false
   },
   "summary": {
-    "contacts": 43,
+    "contacts": 44,
     "companions": 13,
-    "repeaters": 26,
+    "repeaters": 27,
     "roomServers": 4,
-    "floodRoutes": 43,
+    "floodRoutes": 44,
     "learnedPaths": 0,
-    "positionedContacts": 30
+    "positionedContacts": 31
   },
   "contacts": [
     {
@@ -27,8 +27,8 @@
       "type": "Repeater",
       "typeCode": 2,
       "route": "Flood",
-      "lastAdvert": "2026-12-17T09:06:03Z",
-      "lastModified": "2026-12-16T05:06:43Z",
+      "lastAdvert": "2026-12-17T12:06:03Z",
+      "lastModified": "2026-12-16T08:06:44Z",
       "mapLat": 40.0,
       "mapLon": -86.1,
       "mapLocation": "Approximate"
@@ -48,6 +48,17 @@
       "route": "Flood",
       "lastAdvert": "2026-12-16T21:46:33Z",
       "lastModified": "2026-12-15T17:50:20Z",
+      "mapLat": 40.0,
+      "mapLon": -86.0,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "Drew Repeater",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T08:10:48Z",
+      "lastModified": "2026-12-16T08:09:30Z",
       "mapLat": 40.0,
       "mapLon": -86.0,
       "mapLocation": "Approximate"
