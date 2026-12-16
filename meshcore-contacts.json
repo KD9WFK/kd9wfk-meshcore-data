@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-15T21:53:21.104417Z",
+  "updated": "2026-12-16T00:05:01.633123Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -13,11 +13,11 @@
     "exactCoordinatesPublished": false
   },
   "summary": {
-    "contacts": 38,
-    "companions": 10,
+    "contacts": 39,
+    "companions": 11,
     "repeaters": 25,
     "roomServers": 3,
-    "floodRoutes": 38,
+    "floodRoutes": 39,
     "learnedPaths": 0,
     "positionedContacts": 27
   },
@@ -53,6 +53,36 @@
       "mapLocation": "Approximate"
     },
     {
+      "name": "IN.HAM.N9ZK_Noblesville",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-15T23:15:58Z",
+      "lastModified": "2026-12-15T23:16:03Z",
+      "mapLat": 40.0,
+      "mapLon": -86.1,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "WSOG466-14",
+      "type": "Companion",
+      "typeCode": 1,
+      "route": "Flood",
+      "lastAdvert": "2026-12-15T22:46:28Z",
+      "lastModified": "2026-12-15T22:46:33Z"
+    },
+    {
+      "name": "IN.HAM.161&Carey 1w",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-15T22:45:23Z",
+      "lastModified": "2026-12-15T22:45:10Z",
+      "mapLat": 40.0,
+      "mapLon": -86.1,
+      "mapLocation": "Approximate"
+    },
+    {
       "name": "indianaiot.com",
       "type": "Room Server",
       "typeCode": 3,
@@ -72,28 +102,6 @@
       "lastModified": "2026-12-15T20:26:37Z",
       "mapLat": 40.0,
       "mapLon": -86.0,
-      "mapLocation": "Approximate"
-    },
-    {
-      "name": "IN.HAM.N9ZK_Noblesville",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2026-12-15T20:15:54Z",
-      "lastModified": "2026-12-15T20:15:57Z",
-      "mapLat": 40.0,
-      "mapLon": -86.1,
-      "mapLocation": "Approximate"
-    },
-    {
-      "name": "IN.HAM.161&Carey 1w",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2026-12-15T19:45:23Z",
-      "lastModified": "2026-12-15T19:45:13Z",
-      "mapLat": 40.0,
-      "mapLon": -86.1,
       "mapLocation": "Approximate"
     },
     {
