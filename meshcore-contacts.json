@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-16T20:31:35.275504Z",
+  "updated": "2026-12-16T21:17:23.431411Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -13,13 +13,13 @@
     "exactCoordinatesPublished": false
   },
   "summary": {
-    "contacts": 82,
+    "contacts": 83,
     "companions": 21,
-    "repeaters": 56,
+    "repeaters": 57,
     "roomServers": 5,
-    "floodRoutes": 82,
+    "floodRoutes": 83,
     "learnedPaths": 0,
-    "positionedContacts": 62
+    "positionedContacts": 63
   },
   "contacts": [
     {
@@ -127,6 +127,17 @@
       "lastModified": "2026-12-15T17:50:20Z",
       "mapLat": 40.0,
       "mapLon": -86.0,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "Dem_Rpt01",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T21:05:20Z",
+      "lastModified": "2026-12-16T21:05:08Z",
+      "mapLat": 40.1,
+      "mapLon": -86.1,
       "mapLocation": "Approximate"
     },
     {
