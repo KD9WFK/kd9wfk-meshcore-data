@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-16T09:37:28.623525Z",
+  "updated": "2026-12-16T09:47:42.761065Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -13,13 +13,13 @@
     "exactCoordinatesPublished": false
   },
   "summary": {
-    "contacts": 49,
+    "contacts": 50,
     "companions": 14,
-    "repeaters": 31,
+    "repeaters": 32,
     "roomServers": 4,
-    "floodRoutes": 49,
+    "floodRoutes": 50,
     "learnedPaths": 0,
-    "positionedContacts": 35
+    "positionedContacts": 36
   },
   "contacts": [
     {
@@ -50,6 +50,17 @@
       "lastModified": "2026-12-15T17:50:20Z",
       "mapLat": 40.0,
       "mapLon": -86.0,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "IN.BOO.LEBANON.KE9GOO-R",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T09:43:30Z",
+      "lastModified": "2026-12-16T09:43:19Z",
+      "mapLat": 40.1,
+      "mapLon": -86.5,
       "mapLocation": "Approximate"
     },
     {
