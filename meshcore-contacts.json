@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-16T07:24:39.810205Z",
+  "updated": "2026-12-16T07:55:10.362566Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -53,6 +53,17 @@
       "mapLocation": "Approximate"
     },
     {
+      "name": "IN.HAM.161&Carey 1w",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T07:45:23Z",
+      "lastModified": "2026-12-16T07:45:14Z",
+      "mapLat": 40.0,
+      "mapLon": -86.1,
+      "mapLocation": "Approximate"
+    },
+    {
       "name": "JigoObserver 📩 👀",
       "type": "Repeater",
       "typeCode": 2,
@@ -92,17 +103,6 @@
       "route": "Flood",
       "lastAdvert": "2026-12-16T05:16:05Z",
       "lastModified": "2026-12-16T05:16:08Z",
-      "mapLat": 40.0,
-      "mapLon": -86.1,
-      "mapLocation": "Approximate"
-    },
-    {
-      "name": "IN.HAM.161&Carey 1w",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2026-12-16T04:45:23Z",
-      "lastModified": "2026-12-16T04:45:15Z",
       "mapLat": 40.0,
       "mapLon": -86.1,
       "mapLocation": "Approximate"
