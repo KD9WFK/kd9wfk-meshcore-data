@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-16T08:41:12.211561Z",
+  "updated": "2026-12-16T08:56:31.339338Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -13,13 +13,13 @@
     "exactCoordinatesPublished": false
   },
   "summary": {
-    "contacts": 45,
+    "contacts": 46,
     "companions": 14,
-    "repeaters": 27,
+    "repeaters": 28,
     "roomServers": 4,
-    "floodRoutes": 45,
+    "floodRoutes": 46,
     "learnedPaths": 0,
-    "positionedContacts": 32
+    "positionedContacts": 33
   },
   "contacts": [
     {
@@ -50,6 +50,17 @@
       "lastModified": "2026-12-15T17:50:20Z",
       "mapLat": 40.0,
       "mapLon": -86.0,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "IL.SJO Spartan's Reach",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T08:55:26Z",
+      "lastModified": "2026-12-16T08:56:02Z",
+      "mapLat": 40.1,
+      "mapLon": -88.0,
       "mapLocation": "Approximate"
     },
     {
