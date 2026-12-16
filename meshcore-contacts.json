@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-16T05:16:43.489265Z",
+  "updated": "2026-12-16T05:32:04.617947Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -13,13 +13,13 @@
     "exactCoordinatesPublished": false
   },
   "summary": {
-    "contacts": 41,
-    "companions": 12,
+    "contacts": 42,
+    "companions": 13,
     "repeaters": 25,
     "roomServers": 4,
-    "floodRoutes": 41,
+    "floodRoutes": 42,
     "learnedPaths": 0,
-    "positionedContacts": 28
+    "positionedContacts": 29
   },
   "contacts": [
     {
@@ -50,6 +50,17 @@
       "lastModified": "2026-12-15T17:50:20Z",
       "mapLat": 40.0,
       "mapLon": -86.0,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "Error418HomePi",
+      "type": "Companion",
+      "typeCode": 1,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T05:27:46Z",
+      "lastModified": "2026-12-16T05:27:53Z",
+      "mapLat": 40.0,
+      "mapLon": -85.9,
       "mapLocation": "Approximate"
     },
     {
