@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-16T02:17:37.679784Z",
+  "updated": "2026-12-16T02:32:56.710561Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -51,6 +51,14 @@
       "mapLat": 40.0,
       "mapLon": -86.0,
       "mapLocation": "Approximate"
+    },
+    {
+      "name": "LoRaX",
+      "type": "Companion",
+      "typeCode": 1,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T02:32:31Z",
+      "lastModified": "2026-12-16T02:32:35Z"
     },
     {
       "name": "IN.HAM.N9ZK_Noblesville",
@@ -133,14 +141,6 @@
       "mapLat": 40.0,
       "mapLon": -86.0,
       "mapLocation": "Approximate"
-    },
-    {
-      "name": "LoRaX",
-      "type": "Companion",
-      "typeCode": 1,
-      "route": "Flood",
-      "lastAdvert": "2026-12-15T16:17:04Z",
-      "lastModified": "2026-12-15T16:17:08Z"
     },
     {
       "name": "IN.HAM.146/Gray",
