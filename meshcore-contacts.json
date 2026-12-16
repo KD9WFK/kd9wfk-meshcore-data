@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-16T11:30:10.747430Z",
+  "updated": "2026-12-16T11:35:18.549353Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -13,13 +13,13 @@
     "exactCoordinatesPublished": false
   },
   "summary": {
-    "contacts": 57,
+    "contacts": 58,
     "companions": 16,
-    "repeaters": 37,
+    "repeaters": 38,
     "roomServers": 4,
-    "floodRoutes": 57,
+    "floodRoutes": 58,
     "learnedPaths": 0,
-    "positionedContacts": 42
+    "positionedContacts": 43
   },
   "contacts": [
     {
@@ -61,6 +61,17 @@
       "lastModified": "2026-12-15T17:50:20Z",
       "mapLat": 40.0,
       "mapLon": -86.0,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "IL.Mont.KE9EHF.monitor",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T11:31:50Z",
+      "lastModified": "2026-12-16T11:31:58Z",
+      "mapLat": 40.0,
+      "mapLon": -88.6,
       "mapLocation": "Approximate"
     },
     {
