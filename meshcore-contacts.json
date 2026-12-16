@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-16T14:53:51.178582Z",
+  "updated": "2026-12-16T15:04:01.145354Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -116,6 +116,17 @@
       "lastModified": "2026-12-15T17:50:20Z",
       "mapLat": 40.0,
       "mapLon": -86.0,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "IL.SJO Spartan's Reach",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T14:55:26Z",
+      "lastModified": "2026-12-16T14:56:03Z",
+      "mapLat": 40.1,
+      "mapLon": -88.0,
       "mapLocation": "Approximate"
     },
     {
@@ -412,17 +423,6 @@
       "lastModified": "2026-12-16T09:10:01Z",
       "mapLat": 40.1,
       "mapLon": -88.2,
-      "mapLocation": "Approximate"
-    },
-    {
-      "name": "IL.SJO Spartan's Reach",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2026-12-16T08:55:26Z",
-      "lastModified": "2026-12-16T08:56:02Z",
-      "mapLat": 40.1,
-      "mapLon": -88.0,
       "mapLocation": "Approximate"
     },
     {
