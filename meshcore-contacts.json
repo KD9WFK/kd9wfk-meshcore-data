@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-16T09:22:06.945070Z",
+  "updated": "2026-12-16T09:27:16.760235Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -13,11 +13,11 @@
     "exactCoordinatesPublished": false
   },
   "summary": {
-    "contacts": 48,
+    "contacts": 49,
     "companions": 14,
-    "repeaters": 30,
+    "repeaters": 31,
     "roomServers": 4,
-    "floodRoutes": 48,
+    "floodRoutes": 49,
     "learnedPaths": 0,
     "positionedContacts": 35
   },
@@ -480,6 +480,14 @@
       "mapLat": 40.0,
       "mapLon": -86.1,
       "mapLocation": "Approximate"
+    },
+    {
+      "name": "IN.WHI.N9JED.YAGI",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2024-05-29T03:52:32Z",
+      "lastModified": "2026-12-16T09:26:50Z"
     },
     {
       "name": "IN.HAM.116/ELLER",
