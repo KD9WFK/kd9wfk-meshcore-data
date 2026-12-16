@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-16T14:33:27.395577Z",
+  "updated": "2026-12-16T14:53:51.178582Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -116,6 +116,39 @@
       "lastModified": "2026-12-15T17:50:20Z",
       "mapLat": 40.0,
       "mapLon": -86.0,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "IL.CHA.K9SWX.WChampaign",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T14:50:32Z",
+      "lastModified": "2026-12-16T14:50:50Z",
+      "mapLat": 40.1,
+      "mapLon": -88.3,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "IN.BOO.LEBANON.KE9GOV-R",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T14:48:11Z",
+      "lastModified": "2026-12-16T14:47:42Z",
+      "mapLat": 40.0,
+      "mapLon": -86.5,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "IN.WHI.N9JED",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T14:47:53Z",
+      "lastModified": "2026-12-16T14:48:04Z",
+      "mapLat": 40.9,
+      "mapLon": -87.0,
       "mapLocation": "Approximate"
     },
     {
@@ -294,39 +327,6 @@
       "lastModified": "2026-12-16T12:12:30Z",
       "mapLat": 39.6,
       "mapLon": -86.1,
-      "mapLocation": "Approximate"
-    },
-    {
-      "name": "IL.CHA.K9SWX.WChampaign",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2026-12-16T11:50:32Z",
-      "lastModified": "2026-12-16T11:50:44Z",
-      "mapLat": 40.1,
-      "mapLon": -88.3,
-      "mapLocation": "Approximate"
-    },
-    {
-      "name": "IN.BOO.LEBANON.KE9GOV-R",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2026-12-16T11:48:11Z",
-      "lastModified": "2026-12-16T11:47:37Z",
-      "mapLat": 40.0,
-      "mapLon": -86.5,
-      "mapLocation": "Approximate"
-    },
-    {
-      "name": "IN.WHI.N9JED",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2026-12-16T11:47:53Z",
-      "lastModified": "2026-12-16T11:47:59Z",
-      "mapLat": 40.9,
-      "mapLon": -87.0,
       "mapLocation": "Approximate"
     },
     {
