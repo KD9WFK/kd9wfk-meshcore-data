@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-16T05:32:04.617947Z",
+  "updated": "2026-12-16T06:23:12.139277Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -50,6 +50,17 @@
       "lastModified": "2026-12-15T17:50:20Z",
       "mapLat": 40.0,
       "mapLon": -86.0,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "IN.HAM.Noblesville West",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T06:13:48Z",
+      "lastModified": "2026-12-16T06:13:55Z",
+      "mapLat": 40.1,
+      "mapLon": -86.1,
       "mapLocation": "Approximate"
     },
     {
@@ -122,17 +133,6 @@
       "route": "Flood",
       "lastAdvert": "2026-12-16T01:26:18Z",
       "lastModified": "2026-12-16T01:26:29Z"
-    },
-    {
-      "name": "IN.HAM.Noblesville West",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2026-12-16T00:13:48Z",
-      "lastModified": "2026-12-16T00:13:58Z",
-      "mapLat": 40.1,
-      "mapLon": -86.1,
-      "mapLocation": "Approximate"
     },
     {
       "name": "WSOG466-14",
