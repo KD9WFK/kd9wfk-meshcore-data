@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-16T10:49:03.173920Z",
+  "updated": "2026-12-16T10:54:11.318221Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -13,13 +13,13 @@
     "exactCoordinatesPublished": false
   },
   "summary": {
-    "contacts": 53,
+    "contacts": 54,
     "companions": 15,
-    "repeaters": 34,
+    "repeaters": 35,
     "roomServers": 4,
-    "floodRoutes": 53,
+    "floodRoutes": 54,
     "learnedPaths": 0,
-    "positionedContacts": 39
+    "positionedContacts": 40
   },
   "contacts": [
     {
@@ -562,6 +562,17 @@
       "route": "Flood",
       "lastAdvert": "2024-05-15T12:11:19Z",
       "lastModified": "2026-12-13T15:55:00Z"
+    },
+    {
+      "name": "IN.JOH.GRWD.WRECKER",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "1970-01-06T21:01:18Z",
+      "lastModified": "2026-12-16T10:50:52Z",
+      "mapLat": 39.6,
+      "mapLon": -86.1,
+      "mapLocation": "Approximate"
     }
   ]
 }
