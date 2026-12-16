@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-16T00:20:17.524809Z",
+  "updated": "2026-12-16T01:31:33.051268Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -13,13 +13,13 @@
     "exactCoordinatesPublished": false
   },
   "summary": {
-    "contacts": 39,
-    "companions": 11,
+    "contacts": 41,
+    "companions": 12,
     "repeaters": 25,
-    "roomServers": 3,
-    "floodRoutes": 39,
+    "roomServers": 4,
+    "floodRoutes": 41,
     "learnedPaths": 0,
-    "positionedContacts": 27
+    "positionedContacts": 28
   },
   "contacts": [
     {
@@ -51,6 +51,25 @@
       "mapLat": 40.0,
       "mapLon": -86.0,
       "mapLocation": "Approximate"
+    },
+    {
+      "name": "IN.HAM.Camel.Obsvr.RmSv",
+      "type": "Room Server",
+      "typeCode": 3,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T01:30:23Z",
+      "lastModified": "2026-12-16T01:30:30Z",
+      "mapLat": 40.0,
+      "mapLon": -86.1,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "🐶HiggsH4",
+      "type": "Companion",
+      "typeCode": 1,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T01:26:18Z",
+      "lastModified": "2026-12-16T01:26:29Z"
     },
     {
       "name": "IN.HAM.Noblesville West",
