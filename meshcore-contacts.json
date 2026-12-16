@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-16T11:25:02.340666Z",
+  "updated": "2026-12-16T11:30:10.747430Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -61,6 +61,17 @@
       "lastModified": "2026-12-15T17:50:20Z",
       "mapLat": 40.0,
       "mapLon": -86.0,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "Error418HomePi",
+      "type": "Companion",
+      "typeCode": 1,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T11:27:47Z",
+      "lastModified": "2026-12-16T11:27:56Z",
+      "mapLat": 40.0,
+      "mapLon": -85.9,
       "mapLocation": "Approximate"
     },
     {
@@ -212,17 +223,6 @@
       "lastModified": "2026-12-16T06:13:55Z",
       "mapLat": 40.1,
       "mapLon": -86.1,
-      "mapLocation": "Approximate"
-    },
-    {
-      "name": "Error418HomePi",
-      "type": "Companion",
-      "typeCode": 1,
-      "route": "Flood",
-      "lastAdvert": "2026-12-16T05:27:46Z",
-      "lastModified": "2026-12-16T05:27:53Z",
-      "mapLat": 40.0,
-      "mapLon": -85.9,
       "mapLocation": "Approximate"
     },
     {
