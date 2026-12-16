@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-16T11:19:52.661350Z",
+  "updated": "2026-12-16T11:25:02.340666Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -13,13 +13,13 @@
     "exactCoordinatesPublished": false
   },
   "summary": {
-    "contacts": 56,
+    "contacts": 57,
     "companions": 16,
-    "repeaters": 36,
+    "repeaters": 37,
     "roomServers": 4,
-    "floodRoutes": 56,
+    "floodRoutes": 57,
     "learnedPaths": 0,
-    "positionedContacts": 41
+    "positionedContacts": 42
   },
   "contacts": [
     {
@@ -61,6 +61,17 @@
       "lastModified": "2026-12-15T17:50:20Z",
       "mapLat": 40.0,
       "mapLon": -86.0,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "Orange And Black",
+      "type": "Companion",
+      "typeCode": 1,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T11:24:21Z",
+      "lastModified": "2026-12-16T11:24:25Z",
+      "mapLat": 40.8,
+      "mapLon": -88.3,
       "mapLocation": "Approximate"
     },
     {
@@ -113,17 +124,6 @@
       "lastModified": "2026-12-16T10:45:13Z",
       "mapLat": 40.0,
       "mapLon": -86.1,
-      "mapLocation": "Approximate"
-    },
-    {
-      "name": "Orange And Black",
-      "type": "Companion",
-      "typeCode": 1,
-      "route": "Flood",
-      "lastAdvert": "2026-12-16T10:24:20Z",
-      "lastModified": "2026-12-16T10:24:27Z",
-      "mapLat": 40.8,
-      "mapLon": -88.3,
       "mapLocation": "Approximate"
     },
     {
@@ -520,6 +520,17 @@
       "lastModified": "2026-12-13T17:31:32Z",
       "mapLat": 40.1,
       "mapLon": -86.0,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "IL.CHA.URB.ElementApts",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-03-01T12:00:03Z",
+      "lastModified": "2026-12-16T11:22:40Z",
+      "mapLat": 40.1,
+      "mapLon": -88.2,
       "mapLocation": "Approximate"
     },
     {
