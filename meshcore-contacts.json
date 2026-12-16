@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-16T12:00:52.831155Z",
+  "updated": "2026-12-16T13:11:42.733300Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -13,15 +13,26 @@
     "exactCoordinatesPublished": false
   },
   "summary": {
-    "contacts": 62,
+    "contacts": 65,
     "companions": 16,
-    "repeaters": 42,
+    "repeaters": 45,
     "roomServers": 4,
-    "floodRoutes": 62,
+    "floodRoutes": 65,
     "learnedPaths": 0,
-    "positionedContacts": 47
+    "positionedContacts": 49
   },
   "contacts": [
+    {
+      "name": "JRDR2",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-22T08:39:18Z",
+      "lastModified": "2026-12-16T12:59:59Z",
+      "mapLat": 41.3,
+      "mapLon": -87.6,
+      "mapLocation": "Approximate"
+    },
     {
       "name": "🏞️ Jeff Park 🍄",
       "type": "Repeater",
@@ -72,6 +83,72 @@
       "lastModified": "2026-12-15T17:50:20Z",
       "mapLat": 40.0,
       "mapLon": -86.0,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "IN.TPC.WLHadleyMoors",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T12:59:36Z",
+      "lastModified": "2026-12-16T12:59:47Z",
+      "mapLat": 40.5,
+      "mapLon": -86.9,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "indianaiot.com",
+      "type": "Room Server",
+      "typeCode": 3,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T12:48:38Z",
+      "lastModified": "2026-12-16T12:48:45Z",
+      "mapLat": 40.0,
+      "mapLon": -86.0,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "Steve EDC",
+      "type": "Companion",
+      "typeCode": 1,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T12:36:19Z",
+      "lastModified": "2026-12-16T12:36:26Z",
+      "mapLat": 40.8,
+      "mapLon": -88.3,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "IN.HAM.indianaiot.com",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T12:30:53Z",
+      "lastModified": "2026-12-16T12:31:03Z",
+      "mapLat": 40.0,
+      "mapLon": -86.0,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "Orange And Black",
+      "type": "Companion",
+      "typeCode": 1,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T12:24:21Z",
+      "lastModified": "2026-12-16T12:24:23Z",
+      "mapLat": 40.8,
+      "mapLon": -88.3,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "DRZ HQ",
+      "type": "Companion",
+      "typeCode": 1,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T12:12:20Z",
+      "lastModified": "2026-12-16T12:12:30Z",
+      "mapLat": 39.6,
+      "mapLon": -86.1,
       "mapLocation": "Approximate"
     },
     {
@@ -127,17 +204,6 @@
       "lastModified": "2026-12-16T11:27:56Z",
       "mapLat": 40.0,
       "mapLon": -85.9,
-      "mapLocation": "Approximate"
-    },
-    {
-      "name": "Orange And Black",
-      "type": "Companion",
-      "typeCode": 1,
-      "route": "Flood",
-      "lastAdvert": "2026-12-16T11:24:21Z",
-      "lastModified": "2026-12-16T11:24:25Z",
-      "mapLat": 40.8,
-      "mapLon": -88.3,
       "mapLocation": "Approximate"
     },
     {
@@ -237,17 +303,6 @@
       "mapLocation": "Approximate"
     },
     {
-      "name": "Steve EDC",
-      "type": "Companion",
-      "typeCode": 1,
-      "route": "Flood",
-      "lastAdvert": "2026-12-16T08:36:18Z",
-      "lastModified": "2026-12-16T08:36:26Z",
-      "mapLat": 40.8,
-      "mapLon": -88.3,
-      "mapLocation": "Approximate"
-    },
-    {
       "name": "Drew Repeater",
       "type": "Repeater",
       "typeCode": 2,
@@ -278,17 +333,6 @@
       "lastModified": "2026-12-16T06:13:55Z",
       "mapLat": 40.1,
       "mapLon": -86.1,
-      "mapLocation": "Approximate"
-    },
-    {
-      "name": "indianaiot.com",
-      "type": "Room Server",
-      "typeCode": 3,
-      "route": "Flood",
-      "lastAdvert": "2026-12-16T03:24:11Z",
-      "lastModified": "2026-12-16T03:24:25Z",
-      "mapLat": 40.0,
-      "mapLon": -86.0,
       "mapLocation": "Approximate"
     },
     {
@@ -471,17 +515,6 @@
       "mapLocation": "Approximate"
     },
     {
-      "name": "IN.TPC.WLHadleyMoors",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2026-10-22T12:59:29Z",
-      "lastModified": "2026-10-22T12:59:38Z",
-      "mapLat": 40.5,
-      "mapLon": -86.9,
-      "mapLocation": "Approximate"
-    },
-    {
       "name": "EARL AVE RPTR",
       "type": "Repeater",
       "typeCode": 2,
@@ -545,17 +578,6 @@
       "mapLocation": "Approximate"
     },
     {
-      "name": "DRZ HQ",
-      "type": "Companion",
-      "typeCode": 1,
-      "route": "Flood",
-      "lastAdvert": "2026-10-09T07:04:01Z",
-      "lastModified": "2026-10-09T07:04:07Z",
-      "mapLat": 39.6,
-      "mapLon": -86.1,
-      "mapLocation": "Approximate"
-    },
-    {
       "name": "Quark25",
       "type": "Repeater",
       "typeCode": 2,
@@ -587,6 +609,14 @@
       "mapLat": 40.1,
       "mapLon": -88.2,
       "mapLocation": "Approximate"
+    },
+    {
+      "name": "Heltec Repeater",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2024-11-19T10:52:34Z",
+      "lastModified": "2026-12-16T12:58:01Z"
     },
     {
       "name": "IN.HAM.161/HazelDell",
