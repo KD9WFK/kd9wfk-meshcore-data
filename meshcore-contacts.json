@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-16T04:25:23.116702Z",
+  "updated": "2026-12-16T04:45:53.696945Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -53,6 +53,17 @@
       "mapLocation": "Approximate"
     },
     {
+      "name": "IN.HAM.161&Carey 1w",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T04:45:23Z",
+      "lastModified": "2026-12-16T04:45:15Z",
+      "mapLat": 40.0,
+      "mapLon": -86.1,
+      "mapLocation": "Approximate"
+    },
+    {
       "name": "indianaiot.com",
       "type": "Room Server",
       "typeCode": 3,
@@ -78,17 +89,6 @@
       "route": "Flood",
       "lastAdvert": "2026-12-16T02:16:02Z",
       "lastModified": "2026-12-16T02:16:05Z",
-      "mapLat": 40.0,
-      "mapLon": -86.1,
-      "mapLocation": "Approximate"
-    },
-    {
-      "name": "IN.HAM.161&Carey 1w",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2026-12-16T01:45:23Z",
-      "lastModified": "2026-12-16T01:45:13Z",
       "mapLat": 40.0,
       "mapLon": -86.1,
       "mapLocation": "Approximate"
