@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-16T06:33:29.185342Z",
+  "updated": "2026-12-16T07:24:39.810205Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -13,13 +13,13 @@
     "exactCoordinatesPublished": false
   },
   "summary": {
-    "contacts": 42,
+    "contacts": 43,
     "companions": 13,
-    "repeaters": 25,
+    "repeaters": 26,
     "roomServers": 4,
-    "floodRoutes": 42,
+    "floodRoutes": 43,
     "learnedPaths": 0,
-    "positionedContacts": 29
+    "positionedContacts": 30
   },
   "contacts": [
     {
@@ -48,6 +48,17 @@
       "route": "Flood",
       "lastAdvert": "2026-12-16T21:46:33Z",
       "lastModified": "2026-12-15T17:50:20Z",
+      "mapLat": 40.0,
+      "mapLon": -86.0,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "JigoObserver 📩 👀",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T07:24:16Z",
+      "lastModified": "2026-12-16T07:24:23Z",
       "mapLat": 40.0,
       "mapLon": -86.0,
       "mapLocation": "Approximate"
