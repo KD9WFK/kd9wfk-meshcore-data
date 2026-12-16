@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-16T10:54:11.318221Z",
+  "updated": "2026-12-16T11:09:34.627323Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -23,6 +23,17 @@
   },
   "contacts": [
     {
+      "name": "WFLD-SE-QUAD-1",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-17T15:06:03Z",
+      "lastModified": "2026-12-16T11:06:45Z",
+      "mapLat": 40.0,
+      "mapLon": -86.1,
+      "mapLocation": "Approximate"
+    },
+    {
       "name": "IN.BEN.WC9IN.Wadena",
       "type": "Repeater",
       "typeCode": 2,
@@ -31,17 +42,6 @@
       "lastModified": "2026-12-16T10:15:29Z",
       "mapLat": 40.7,
       "mapLon": -87.3,
-      "mapLocation": "Approximate"
-    },
-    {
-      "name": "WFLD-SE-QUAD-1",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2026-12-17T12:06:03Z",
-      "lastModified": "2026-12-16T08:06:44Z",
-      "mapLat": 40.0,
-      "mapLon": -86.1,
       "mapLocation": "Approximate"
     },
     {
