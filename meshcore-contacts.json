@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-16T18:30:59.831723Z",
+  "updated": "2026-12-16T19:01:36.571531Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -13,13 +13,13 @@
     "exactCoordinatesPublished": false
   },
   "summary": {
-    "contacts": 80,
+    "contacts": 81,
     "companions": 20,
-    "repeaters": 55,
+    "repeaters": 56,
     "roomServers": 5,
-    "floodRoutes": 80,
+    "floodRoutes": 81,
     "learnedPaths": 0,
-    "positionedContacts": 61
+    "positionedContacts": 62
   },
   "contacts": [
     {
@@ -740,6 +740,17 @@
       "route": "Flood",
       "lastAdvert": "2024-11-19T10:52:34Z",
       "lastModified": "2026-12-16T12:58:01Z"
+    },
+    {
+      "name": "N9DAM T096",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2024-07-21T18:55:18Z",
+      "lastModified": "2026-12-16T19:00:56Z",
+      "mapLat": 40.1,
+      "mapLon": -86.1,
+      "mapLocation": "Approximate"
     },
     {
       "name": "McHazelwood G2 Repeater",
