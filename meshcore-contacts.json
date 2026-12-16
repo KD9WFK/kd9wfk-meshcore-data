@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-16T08:20:43.040895Z",
+  "updated": "2026-12-16T08:41:12.211561Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -13,13 +13,13 @@
     "exactCoordinatesPublished": false
   },
   "summary": {
-    "contacts": 44,
-    "companions": 13,
+    "contacts": 45,
+    "companions": 14,
     "repeaters": 27,
     "roomServers": 4,
-    "floodRoutes": 44,
+    "floodRoutes": 45,
     "learnedPaths": 0,
-    "positionedContacts": 31
+    "positionedContacts": 32
   },
   "contacts": [
     {
@@ -50,6 +50,17 @@
       "lastModified": "2026-12-15T17:50:20Z",
       "mapLat": 40.0,
       "mapLon": -86.0,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "Steve EDC",
+      "type": "Companion",
+      "typeCode": 1,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T08:36:18Z",
+      "lastModified": "2026-12-16T08:36:26Z",
+      "mapLat": 40.8,
+      "mapLon": -88.3,
       "mapLocation": "Approximate"
     },
     {
