@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-16T15:09:08.670517Z",
+  "updated": "2026-12-16T18:00:35.432542Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -13,13 +13,13 @@
     "exactCoordinatesPublished": false
   },
   "summary": {
-    "contacts": 78,
+    "contacts": 80,
     "companions": 20,
-    "repeaters": 54,
-    "roomServers": 4,
-    "floodRoutes": 78,
+    "repeaters": 55,
+    "roomServers": 5,
+    "floodRoutes": 80,
     "learnedPaths": 0,
-    "positionedContacts": 59
+    "positionedContacts": 61
   },
   "contacts": [
     {
@@ -45,6 +45,17 @@
       "mapLocation": "Approximate"
     },
     {
+      "name": "IN.HAM.HWY32/PebleBrk.M",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-19T01:53:35Z",
+      "lastModified": "2026-12-16T17:59:18Z",
+      "mapLat": 40.0,
+      "mapLon": -86.1,
+      "mapLocation": "Approximate"
+    },
+    {
       "name": "Miamisburg Mound Repeat",
       "type": "Repeater",
       "typeCode": 2,
@@ -67,6 +78,17 @@
       "mapLocation": "Approximate"
     },
     {
+      "name": "WFLD-SE-QUAD-1",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-17T21:06:03Z",
+      "lastModified": "2026-12-16T17:06:46Z",
+      "mapLat": 40.0,
+      "mapLon": -86.1,
+      "mapLocation": "Approximate"
+    },
+    {
       "name": "IN.HOW.Heritage",
       "type": "Repeater",
       "typeCode": 2,
@@ -75,17 +97,6 @@
       "lastModified": "2026-12-16T14:15:42Z",
       "mapLat": 40.5,
       "mapLon": -86.4,
-      "mapLocation": "Approximate"
-    },
-    {
-      "name": "WFLD-SE-QUAD-1",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2026-12-17T18:06:03Z",
-      "lastModified": "2026-12-16T14:06:48Z",
-      "mapLat": 40.0,
-      "mapLon": -86.1,
       "mapLocation": "Approximate"
     },
     {
@@ -116,6 +127,39 @@
       "lastModified": "2026-12-15T17:50:20Z",
       "mapLat": 40.0,
       "mapLon": -86.0,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "IN.HAM.N9ZK_Noblesville",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T17:16:17Z",
+      "lastModified": "2026-12-16T17:16:25Z",
+      "mapLat": 40.0,
+      "mapLon": -86.1,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "IN.BOO.LEBANON.KE9GOO-R",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T15:43:30Z",
+      "lastModified": "2026-12-16T15:43:18Z",
+      "mapLat": 40.1,
+      "mapLon": -86.5,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "IMA.IN.MNT.Linden",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T15:26:40Z",
+      "lastModified": "2026-12-16T15:26:55Z",
+      "mapLat": 40.2,
+      "mapLon": -86.9,
       "mapLocation": "Approximate"
     },
     {
@@ -379,39 +423,6 @@
       "lastModified": "2026-12-16T11:18:18Z"
     },
     {
-      "name": "IN.HAM.N9ZK_Noblesville",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2026-12-16T11:16:10Z",
-      "lastModified": "2026-12-16T11:16:15Z",
-      "mapLat": 40.0,
-      "mapLon": -86.1,
-      "mapLocation": "Approximate"
-    },
-    {
-      "name": "IMA.IN.MNT.Linden",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2026-12-16T11:10:36Z",
-      "lastModified": "2026-12-16T11:10:47Z",
-      "mapLat": 40.2,
-      "mapLon": -86.9,
-      "mapLocation": "Approximate"
-    },
-    {
-      "name": "IN.BOO.LEBANON.KE9GOO-R",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2026-12-16T09:43:30Z",
-      "lastModified": "2026-12-16T09:43:19Z",
-      "mapLat": 40.1,
-      "mapLon": -86.5,
-      "mapLocation": "Approximate"
-    },
-    {
       "name": "IMA.IN.FOU.Vberg",
       "type": "Repeater",
       "typeCode": 2,
@@ -524,17 +535,6 @@
       "lastModified": "2026-12-13T05:03:02Z",
       "mapLat": 40.1,
       "mapLon": -86.0,
-      "mapLocation": "Approximate"
-    },
-    {
-      "name": "IN.HAM.HWY32/PebleBrk.M",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2026-12-14T08:50:48Z",
-      "lastModified": "2026-12-13T04:54:10Z",
-      "mapLat": 40.0,
-      "mapLon": -86.1,
       "mapLocation": "Approximate"
     },
     {
@@ -772,6 +772,39 @@
       "lastModified": "2026-12-16T09:26:50Z"
     },
     {
+      "name": "NOBLSVL Room“hello”",
+      "type": "Room Server",
+      "typeCode": 3,
+      "route": "Flood",
+      "lastAdvert": "2024-05-19T08:52:33Z",
+      "lastModified": "2026-12-16T15:34:24Z",
+      "mapLat": 40.0,
+      "mapLon": -86.0,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "IN.HAM.NobleSouthObserv",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2024-05-19T08:52:33Z",
+      "lastModified": "2026-12-16T15:34:26Z",
+      "mapLat": 40.0,
+      "mapLon": -86.0,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "IN.HAM.116/ELLER",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2024-05-18T01:52:35Z",
+      "lastModified": "2026-12-16T15:30:03Z",
+      "mapLat": 40.0,
+      "mapLon": -86.1,
+      "mapLocation": "Approximate"
+    },
+    {
       "name": "IN.PUT.N9BUD-GREENCASTL",
       "type": "Repeater",
       "typeCode": 2,
@@ -780,17 +813,6 @@
       "lastModified": "2026-12-16T10:31:04Z",
       "mapLat": 39.6,
       "mapLon": -86.8,
-      "mapLocation": "Approximate"
-    },
-    {
-      "name": "IN.HAM.116/ELLER",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2024-05-17T19:52:35Z",
-      "lastModified": "2026-12-16T09:30:01Z",
-      "mapLat": 40.0,
-      "mapLon": -86.1,
       "mapLocation": "Approximate"
     },
     {
