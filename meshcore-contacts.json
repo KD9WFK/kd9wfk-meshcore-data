@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-16T13:58:01.799949Z",
+  "updated": "2026-12-16T14:33:27.395577Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -13,13 +13,13 @@
     "exactCoordinatesPublished": false
   },
   "summary": {
-    "contacts": 72,
-    "companions": 18,
-    "repeaters": 50,
+    "contacts": 78,
+    "companions": 20,
+    "repeaters": 54,
     "roomServers": 4,
-    "floodRoutes": 72,
+    "floodRoutes": 78,
     "learnedPaths": 0,
-    "positionedContacts": 55
+    "positionedContacts": 59
   },
   "contacts": [
     {
@@ -45,6 +45,17 @@
       "mapLocation": "Approximate"
     },
     {
+      "name": "Miamisburg Mound Repeat",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-18T22:17:04Z",
+      "lastModified": "2026-12-16T14:06:30Z",
+      "mapLat": 39.6,
+      "mapLon": -84.3,
+      "mapLocation": "Approximate"
+    },
+    {
       "name": "IN.TPC.WLCumberlandPark",
       "type": "Repeater",
       "typeCode": 2,
@@ -56,12 +67,23 @@
       "mapLocation": "Approximate"
     },
     {
+      "name": "IN.HOW.Heritage",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-17T18:15:08Z",
+      "lastModified": "2026-12-16T14:15:42Z",
+      "mapLat": 40.5,
+      "mapLon": -86.4,
+      "mapLocation": "Approximate"
+    },
+    {
       "name": "WFLD-SE-QUAD-1",
       "type": "Repeater",
       "typeCode": 2,
       "route": "Flood",
-      "lastAdvert": "2026-12-17T15:06:03Z",
-      "lastModified": "2026-12-16T11:06:45Z",
+      "lastAdvert": "2026-12-17T18:06:03Z",
+      "lastModified": "2026-12-16T14:06:48Z",
       "mapLat": 40.0,
       "mapLon": -86.1,
       "mapLocation": "Approximate"
@@ -95,6 +117,66 @@
       "mapLat": 40.0,
       "mapLon": -86.0,
       "mapLocation": "Approximate"
+    },
+    {
+      "name": "indianaiot.com",
+      "type": "Room Server",
+      "typeCode": 3,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T14:30:55Z",
+      "lastModified": "2026-12-16T14:31:13Z",
+      "mapLat": 40.0,
+      "mapLon": -86.0,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "QMO1",
+      "type": "Companion",
+      "typeCode": 1,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T14:26:53Z",
+      "lastModified": "2026-12-16T14:27:05Z"
+    },
+    {
+      "name": "IMA.IN.CLI.FrankfortPwr",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T14:24:00Z",
+      "lastModified": "2026-12-16T14:24:04Z",
+      "mapLat": 40.3,
+      "mapLon": -86.5,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "WC9IN Mobile Trailer",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T14:11:38Z",
+      "lastModified": "2026-12-16T14:13:04Z",
+      "mapLat": 40.6,
+      "mapLon": -87.3,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "IL.CHA.K9SWX.CarRPT",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T14:04:34Z",
+      "lastModified": "2026-12-16T14:04:47Z",
+      "mapLat": 40.1,
+      "mapLon": -88.3,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "8KJPocket",
+      "type": "Companion",
+      "typeCode": 1,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T14:04:01Z",
+      "lastModified": "2026-12-16T14:04:17Z"
     },
     {
       "name": "IN.HAM.161&Carey 1w",
@@ -168,17 +250,6 @@
       "lastModified": "2026-12-16T12:59:47Z",
       "mapLat": 40.5,
       "mapLon": -86.9,
-      "mapLocation": "Approximate"
-    },
-    {
-      "name": "indianaiot.com",
-      "type": "Room Server",
-      "typeCode": 3,
-      "route": "Flood",
-      "lastAdvert": "2026-12-16T12:48:38Z",
-      "lastModified": "2026-12-16T12:48:45Z",
-      "mapLat": 40.0,
-      "mapLon": -86.0,
       "mapLocation": "Approximate"
     },
     {
@@ -297,17 +368,6 @@
       "lastModified": "2026-12-16T11:16:15Z",
       "mapLat": 40.0,
       "mapLon": -86.1,
-      "mapLocation": "Approximate"
-    },
-    {
-      "name": "WC9IN Mobile Trailer",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2026-12-16T11:11:39Z",
-      "lastModified": "2026-12-16T11:13:07Z",
-      "mapLat": 40.6,
-      "mapLon": -87.3,
       "mapLocation": "Approximate"
     },
     {
