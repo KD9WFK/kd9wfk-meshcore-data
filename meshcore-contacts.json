@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-16T11:09:34.627323Z",
+  "updated": "2026-12-16T11:14:43.206329Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -13,13 +13,13 @@
     "exactCoordinatesPublished": false
   },
   "summary": {
-    "contacts": 54,
+    "contacts": 55,
     "companions": 15,
-    "repeaters": 35,
+    "repeaters": 36,
     "roomServers": 4,
-    "floodRoutes": 54,
+    "floodRoutes": 55,
     "learnedPaths": 0,
-    "positionedContacts": 40
+    "positionedContacts": 41
   },
   "contacts": [
     {
@@ -61,6 +61,28 @@
       "lastModified": "2026-12-15T17:50:20Z",
       "mapLat": 40.0,
       "mapLon": -86.0,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "WC9IN Mobile Trailer",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T11:11:39Z",
+      "lastModified": "2026-12-16T11:13:07Z",
+      "mapLat": 40.6,
+      "mapLon": -87.3,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "IMA.IN.MNT.Linden",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T11:10:36Z",
+      "lastModified": "2026-12-16T11:10:47Z",
+      "mapLat": 40.2,
+      "mapLon": -86.9,
       "mapLocation": "Approximate"
     },
     {
@@ -383,17 +405,6 @@
       "lastModified": "2026-10-22T12:52:39Z",
       "mapLat": 40.5,
       "mapLon": -86.9,
-      "mapLocation": "Approximate"
-    },
-    {
-      "name": "IN.BEN.WC9IN Event Trai",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2026-10-22T13:10:52Z",
-      "lastModified": "2026-10-22T13:14:04Z",
-      "mapLat": 40.6,
-      "mapLon": -87.3,
       "mapLocation": "Approximate"
     },
     {
