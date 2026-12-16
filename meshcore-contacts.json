@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-16T06:23:12.139277Z",
+  "updated": "2026-12-16T06:33:29.185342Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -420,8 +420,8 @@
       "type": "Repeater",
       "typeCode": 2,
       "route": "Flood",
-      "lastAdvert": "2024-05-17T13:52:35Z",
-      "lastModified": "2026-12-16T03:30:02Z",
+      "lastAdvert": "2024-05-17T16:52:35Z",
+      "lastModified": "2026-12-16T06:30:03Z",
       "mapLat": 40.0,
       "mapLon": -86.1,
       "mapLocation": "Approximate"
