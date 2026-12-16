@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-16T19:01:36.571531Z",
+  "updated": "2026-12-16T19:47:32.570915Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -13,11 +13,11 @@
     "exactCoordinatesPublished": false
   },
   "summary": {
-    "contacts": 81,
-    "companions": 20,
+    "contacts": 82,
+    "companions": 21,
     "repeaters": 56,
     "roomServers": 5,
-    "floodRoutes": 81,
+    "floodRoutes": 82,
     "learnedPaths": 0,
     "positionedContacts": 62
   },
@@ -127,6 +127,25 @@
       "lastModified": "2026-12-15T17:50:20Z",
       "mapLat": 40.0,
       "mapLon": -86.0,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "HoosierEMS | TEcho1",
+      "type": "Companion",
+      "typeCode": 1,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T19:46:50Z",
+      "lastModified": "2026-12-16T19:46:59Z"
+    },
+    {
+      "name": "IN.HAM.161&Carey 1w",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T19:45:23Z",
+      "lastModified": "2026-12-16T19:45:10Z",
+      "mapLat": 40.0,
+      "mapLon": -86.1,
       "mapLocation": "Approximate"
     },
     {
@@ -273,17 +292,6 @@
       "route": "Flood",
       "lastAdvert": "2026-12-16T14:04:01Z",
       "lastModified": "2026-12-16T14:04:17Z"
-    },
-    {
-      "name": "IN.HAM.161&Carey 1w",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2026-12-16T13:45:23Z",
-      "lastModified": "2026-12-16T13:45:18Z",
-      "mapLat": 40.0,
-      "mapLon": -86.1,
-      "mapLocation": "Approximate"
     },
     {
       "name": "IN.FOU.WC9IN.Covington",
