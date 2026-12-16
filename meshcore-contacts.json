@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-16T10:18:20.654762Z",
+  "updated": "2026-12-16T10:28:33.227633Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -13,13 +13,13 @@
     "exactCoordinatesPublished": false
   },
   "summary": {
-    "contacts": 51,
-    "companions": 14,
+    "contacts": 52,
+    "companions": 15,
     "repeaters": 33,
     "roomServers": 4,
-    "floodRoutes": 51,
+    "floodRoutes": 52,
     "learnedPaths": 0,
-    "positionedContacts": 37
+    "positionedContacts": 38
   },
   "contacts": [
     {
@@ -61,6 +61,17 @@
       "lastModified": "2026-12-15T17:50:20Z",
       "mapLat": 40.0,
       "mapLon": -86.0,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "Orange And Black",
+      "type": "Companion",
+      "typeCode": 1,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T10:24:20Z",
+      "lastModified": "2026-12-16T10:24:27Z",
+      "mapLat": 40.8,
+      "mapLon": -88.3,
       "mapLocation": "Approximate"
     },
     {
