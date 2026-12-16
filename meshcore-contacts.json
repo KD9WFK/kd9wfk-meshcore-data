@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-16T13:11:42.733300Z",
+  "updated": "2026-12-16T13:47:48.510444Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -13,13 +13,13 @@
     "exactCoordinatesPublished": false
   },
   "summary": {
-    "contacts": 65,
-    "companions": 16,
-    "repeaters": 45,
+    "contacts": 72,
+    "companions": 18,
+    "repeaters": 50,
     "roomServers": 4,
-    "floodRoutes": 65,
+    "floodRoutes": 72,
     "learnedPaths": 0,
-    "positionedContacts": 49
+    "positionedContacts": 55
   },
   "contacts": [
     {
@@ -83,6 +83,69 @@
       "lastModified": "2026-12-15T17:50:20Z",
       "mapLat": 40.0,
       "mapLon": -86.0,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "IN.HAM.161&Carey 1w",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T13:45:23Z",
+      "lastModified": "2026-12-16T13:45:18Z",
+      "mapLat": 40.0,
+      "mapLon": -86.1,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "IN.FOU.WC9IN.Covington",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T13:39:54Z",
+      "lastModified": "2026-12-16T13:40:01Z",
+      "mapLat": 40.1,
+      "mapLon": -87.4,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "Josh Repeater",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T13:38:10Z",
+      "lastModified": "2026-12-16T13:38:23Z",
+      "mapLat": 40.2,
+      "mapLon": -86.5,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "IN.TPC.LafHickoryRidge",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T13:37:46Z",
+      "lastModified": "2026-12-16T13:37:55Z",
+      "mapLat": 40.4,
+      "mapLon": -86.9,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "1jetup20",
+      "type": "Companion",
+      "typeCode": 1,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T13:27:15Z",
+      "lastModified": "2026-12-16T13:27:22Z"
+    },
+    {
+      "name": "IL.CHA.K9SWX-Stan",
+      "type": "Companion",
+      "typeCode": 1,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T13:26:49Z",
+      "lastModified": "2026-12-16T13:27:03Z",
+      "mapLat": 40.1,
+      "mapLon": -88.3,
       "mapLocation": "Approximate"
     },
     {
@@ -245,17 +308,6 @@
       "lastModified": "2026-12-16T11:10:47Z",
       "mapLat": 40.2,
       "mapLon": -86.9,
-      "mapLocation": "Approximate"
-    },
-    {
-      "name": "IN.HAM.161&Carey 1w",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2026-12-16T10:45:23Z",
-      "lastModified": "2026-12-16T10:45:13Z",
-      "mapLat": 40.0,
-      "mapLon": -86.1,
       "mapLocation": "Approximate"
     },
     {
@@ -589,6 +641,17 @@
       "mapLocation": "Approximate"
     },
     {
+      "name": "CUK-R",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-03-27T20:00:06Z",
+      "lastModified": "2026-12-16T13:33:08Z",
+      "mapLat": 42.4,
+      "mapLon": -88.2,
+      "mapLocation": "Approximate"
+    },
+    {
       "name": "MORSE Room Serv.Observe",
       "type": "Room Server",
       "typeCode": 3,
@@ -617,6 +680,17 @@
       "route": "Flood",
       "lastAdvert": "2024-11-19T10:52:34Z",
       "lastModified": "2026-12-16T12:58:01Z"
+    },
+    {
+      "name": "McHazelwood G2 Repeater",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2024-07-05T17:09:45Z",
+      "lastModified": "2026-12-16T13:23:56Z",
+      "mapLat": 42.4,
+      "mapLon": -88.3,
+      "mapLocation": "Approximate"
     },
     {
       "name": "IN.HAM.161/HazelDell",
