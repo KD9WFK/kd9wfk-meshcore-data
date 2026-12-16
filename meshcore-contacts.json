@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-16T09:11:52.472806Z",
+  "updated": "2026-12-16T09:22:06.945070Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -13,13 +13,13 @@
     "exactCoordinatesPublished": false
   },
   "summary": {
-    "contacts": 47,
+    "contacts": 48,
     "companions": 14,
-    "repeaters": 29,
+    "repeaters": 30,
     "roomServers": 4,
-    "floodRoutes": 47,
+    "floodRoutes": 48,
     "learnedPaths": 0,
-    "positionedContacts": 34
+    "positionedContacts": 35
   },
   "contacts": [
     {
@@ -50,6 +50,17 @@
       "lastModified": "2026-12-15T17:50:20Z",
       "mapLat": 40.0,
       "mapLon": -86.0,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "IMA.IN.FOU.Vberg",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-16T09:17:23Z",
+      "lastModified": "2026-12-16T09:17:33Z",
+      "mapLat": 40.1,
+      "mapLon": -87.3,
       "mapLocation": "Approximate"
     },
     {
