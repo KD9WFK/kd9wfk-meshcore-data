@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-31T17:22:09.698147Z",
+  "updated": "2026-12-31T18:02:53.586772Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -22,6 +22,17 @@
     "positionedContacts": 63
   },
   "contacts": [
+    {
+      "name": "IN.HAM.HWY32/PebleBrk.M",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2027-01-03T01:53:35Z",
+      "lastModified": "2026-12-31T17:59:38Z",
+      "mapLat": 40.0,
+      "mapLon": -86.1,
+      "mapLocation": "Approximate"
+    },
     {
       "name": "WFLD-SE-QUAD-1",
       "type": "Repeater",
@@ -64,17 +75,6 @@
       "lastModified": "2026-12-16T11:58:18Z",
       "mapLat": 42.0,
       "mapLon": -87.8,
-      "mapLocation": "Approximate"
-    },
-    {
-      "name": "IN.HAM.HWY32/PebleBrk.M",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2026-12-19T01:53:35Z",
-      "lastModified": "2026-12-16T17:59:18Z",
-      "mapLat": 40.0,
-      "mapLon": -86.1,
       "mapLocation": "Approximate"
     },
     {
