@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-31T18:02:53.586772Z",
+  "updated": "2026-12-31T20:54:25.436887Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -13,13 +13,13 @@
     "exactCoordinatesPublished": false
   },
   "summary": {
-    "contacts": 83,
+    "contacts": 86,
     "companions": 21,
-    "repeaters": 57,
-    "roomServers": 5,
-    "floodRoutes": 83,
+    "repeaters": 58,
+    "roomServers": 7,
+    "floodRoutes": 86,
     "learnedPaths": 0,
-    "positionedContacts": 63
+    "positionedContacts": 65
   },
   "contacts": [
     {
@@ -45,12 +45,53 @@
       "mapLocation": "Approximate"
     },
     {
+      "name": "LoRaX",
+      "type": "Companion",
+      "typeCode": 1,
+      "route": "Flood",
+      "lastAdvert": "2026-12-31T20:35:58Z",
+      "lastModified": "2026-12-31T20:36:05Z"
+    },
+    {
+      "name": "indianaiot.com",
+      "type": "Room Server",
+      "typeCode": 3,
+      "route": "Flood",
+      "lastAdvert": "2026-12-31T20:26:58Z",
+      "lastModified": "2026-12-31T20:27:08Z",
+      "mapLat": 40.0,
+      "mapLon": -86.0,
+      "mapLocation": "Approximate"
+    },
+    {
       "name": "IN.HAM.161&Carey 1w",
       "type": "Repeater",
       "typeCode": 2,
       "route": "Flood",
-      "lastAdvert": "2026-12-31T16:45:25Z",
-      "lastModified": "2026-12-31T16:44:56Z",
+      "lastAdvert": "2026-12-31T19:45:25Z",
+      "lastModified": "2026-12-31T19:44:55Z",
+      "mapLat": 40.0,
+      "mapLon": -86.1,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "IN.HAM.indianaiot.com",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-31T19:26:55Z",
+      "lastModified": "2026-12-31T19:27:04Z",
+      "mapLat": 40.0,
+      "mapLon": -86.0,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "IN.HAM.N9ZK_Noblesville",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-31T18:37:56Z",
+      "lastModified": "2026-12-31T18:37:59Z",
       "mapLat": 40.0,
       "mapLon": -86.1,
       "mapLocation": "Approximate"
@@ -152,17 +193,6 @@
       "mapLocation": "Approximate"
     },
     {
-      "name": "IN.HAM.N9ZK_Noblesville",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2026-12-16T20:16:21Z",
-      "lastModified": "2026-12-16T20:16:23Z",
-      "mapLat": 40.0,
-      "mapLon": -86.1,
-      "mapLocation": "Approximate"
-    },
-    {
       "name": "HoosierEMS | TEcho1",
       "type": "Companion",
       "typeCode": 1,
@@ -191,14 +221,6 @@
       "mapLat": 40.2,
       "mapLon": -86.9,
       "mapLocation": "Approximate"
-    },
-    {
-      "name": "LoRaX",
-      "type": "Companion",
-      "typeCode": 1,
-      "route": "Flood",
-      "lastAdvert": "2026-12-16T15:05:35Z",
-      "lastModified": "2026-12-16T15:05:38Z"
     },
     {
       "name": "IL.SJO Spartan's Reach",
@@ -242,17 +264,6 @@
       "lastModified": "2026-12-16T14:48:04Z",
       "mapLat": 40.9,
       "mapLon": -87.0,
-      "mapLocation": "Approximate"
-    },
-    {
-      "name": "indianaiot.com",
-      "type": "Room Server",
-      "typeCode": 3,
-      "route": "Flood",
-      "lastAdvert": "2026-12-16T14:30:55Z",
-      "lastModified": "2026-12-16T14:31:13Z",
-      "mapLat": 40.0,
-      "mapLon": -86.0,
       "mapLocation": "Approximate"
     },
     {
@@ -376,17 +387,6 @@
       "lastModified": "2026-12-16T12:36:26Z",
       "mapLat": 40.8,
       "mapLon": -88.3,
-      "mapLocation": "Approximate"
-    },
-    {
-      "name": "IN.HAM.indianaiot.com",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2026-12-16T12:30:53Z",
-      "lastModified": "2026-12-16T12:31:03Z",
-      "mapLat": 40.0,
-      "mapLon": -86.0,
       "mapLocation": "Approximate"
     },
     {
@@ -731,6 +731,25 @@
       "mapLocation": "Approximate"
     },
     {
+      "name": "CCRB_family",
+      "type": "Room Server",
+      "typeCode": 3,
+      "route": "Flood",
+      "lastAdvert": "2026-03-13T00:00:08Z",
+      "lastModified": "2026-12-31T19:43:50Z"
+    },
+    {
+      "name": "CIARA_bulletins",
+      "type": "Room Server",
+      "typeCode": 3,
+      "route": "Flood",
+      "lastAdvert": "2026-03-12T23:04:06Z",
+      "lastModified": "2026-12-31T19:34:39Z",
+      "mapLat": 40.1,
+      "mapLon": -86.1,
+      "mapLocation": "Approximate"
+    },
+    {
       "name": "MORSE Room Serv.Observe",
       "type": "Room Server",
       "typeCode": 3,
@@ -800,6 +819,17 @@
       "route": "Flood",
       "lastAdvert": "2024-05-29T03:52:32Z",
       "lastModified": "2026-12-16T09:26:50Z"
+    },
+    {
+      "name": "KMP RPT",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2024-05-20T10:52:33Z",
+      "lastModified": "2026-12-31T19:43:13Z",
+      "mapLat": 39.9,
+      "mapLon": -86.1,
+      "mapLocation": "Approximate"
     },
     {
       "name": "NOBLSVL Room“hello”",
