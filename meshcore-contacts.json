@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-31T22:35:34.287570Z",
+  "updated": "2026-12-31T22:45:51.352376Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -56,6 +56,17 @@
       "mapLocation": "Approximate"
     },
     {
+      "name": "IN.HAM.161&Carey 1w",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-31T22:45:25Z",
+      "lastModified": "2026-12-31T22:44:55Z",
+      "mapLat": 40.0,
+      "mapLon": -86.1,
+      "mapLocation": "Approximate"
+    },
+    {
       "name": "Wired_T9",
       "type": "Companion",
       "typeCode": 1,
@@ -91,17 +102,6 @@
       "lastModified": "2026-12-31T20:27:08Z",
       "mapLat": 40.0,
       "mapLon": -86.0,
-      "mapLocation": "Approximate"
-    },
-    {
-      "name": "IN.HAM.161&Carey 1w",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2026-12-31T19:45:25Z",
-      "lastModified": "2026-12-31T19:44:55Z",
-      "mapLat": 40.0,
-      "mapLon": -86.1,
       "mapLocation": "Approximate"
     },
     {
