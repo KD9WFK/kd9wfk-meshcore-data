@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-31T20:54:25.436887Z",
+  "updated": "2026-12-31T22:35:34.287570Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -23,6 +23,17 @@
   },
   "contacts": [
     {
+      "name": "IN.HAM.146/Gray",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2027-01-03T05:43:50Z",
+      "lastModified": "2026-12-31T21:50:33Z",
+      "mapLat": 40.0,
+      "mapLon": -86.1,
+      "mapLocation": "Approximate"
+    },
+    {
       "name": "IN.HAM.HWY32/PebleBrk.M",
       "type": "Repeater",
       "typeCode": 2,
@@ -40,6 +51,25 @@
       "route": "Flood",
       "lastAdvert": "2027-01-01T21:06:06Z",
       "lastModified": "2026-12-31T17:06:30Z",
+      "mapLat": 40.0,
+      "mapLon": -86.1,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "Wired_T9",
+      "type": "Companion",
+      "typeCode": 1,
+      "route": "Flood",
+      "lastAdvert": "2026-12-31T22:17:36Z",
+      "lastModified": "2026-12-31T22:17:44Z"
+    },
+    {
+      "name": "IN.HAM.N9ZK_Noblesville",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2026-12-31T21:38:00Z",
+      "lastModified": "2026-12-31T21:38:03Z",
       "mapLat": 40.0,
       "mapLon": -86.1,
       "mapLocation": "Approximate"
@@ -83,17 +113,6 @@
       "lastModified": "2026-12-31T19:27:04Z",
       "mapLat": 40.0,
       "mapLon": -86.0,
-      "mapLocation": "Approximate"
-    },
-    {
-      "name": "IN.HAM.N9ZK_Noblesville",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2026-12-31T18:37:56Z",
-      "lastModified": "2026-12-31T18:37:59Z",
-      "mapLat": 40.0,
-      "mapLon": -86.1,
       "mapLocation": "Approximate"
     },
     {
@@ -535,17 +554,6 @@
       "mapLocation": "Approximate"
     },
     {
-      "name": "IN.HAM.146/Gray",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2026-12-15T05:43:49Z",
-      "lastModified": "2026-12-12T21:49:54Z",
-      "mapLat": 40.0,
-      "mapLon": -86.1,
-      "mapLocation": "Approximate"
-    },
-    {
       "name": "IN.HAM.MORSE_SOUTH",
       "type": "Repeater",
       "typeCode": 2,
@@ -555,14 +563,6 @@
       "mapLat": 40.1,
       "mapLon": -86.0,
       "mapLocation": "Approximate"
-    },
-    {
-      "name": "Wired_T9",
-      "type": "Companion",
-      "typeCode": 1,
-      "route": "Flood",
-      "lastAdvert": "2026-12-13T18:03:18Z",
-      "lastModified": "2026-12-13T18:03:23Z"
     },
     {
       "name": "KM06-helv4",
@@ -731,23 +731,23 @@
       "mapLocation": "Approximate"
     },
     {
+      "name": "CIARA_bulletins",
+      "type": "Room Server",
+      "typeCode": 3,
+      "route": "Flood",
+      "lastAdvert": "2026-03-13T02:04:06Z",
+      "lastModified": "2026-12-31T22:34:44Z",
+      "mapLat": 40.1,
+      "mapLon": -86.1,
+      "mapLocation": "Approximate"
+    },
+    {
       "name": "CCRB_family",
       "type": "Room Server",
       "typeCode": 3,
       "route": "Flood",
       "lastAdvert": "2026-03-13T00:00:08Z",
       "lastModified": "2026-12-31T19:43:50Z"
-    },
-    {
-      "name": "CIARA_bulletins",
-      "type": "Room Server",
-      "typeCode": 3,
-      "route": "Flood",
-      "lastAdvert": "2026-03-12T23:04:06Z",
-      "lastModified": "2026-12-31T19:34:39Z",
-      "mapLat": 40.1,
-      "mapLon": -86.1,
-      "mapLocation": "Approximate"
     },
     {
       "name": "MORSE Room Serv.Observe",
