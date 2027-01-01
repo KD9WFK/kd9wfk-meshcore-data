@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2027-01-01T16:17:17.479254Z",
+  "updated": "2027-01-01T16:27:29.627601Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -13,13 +13,13 @@
     "exactCoordinatesPublished": false
   },
   "summary": {
-    "contacts": 91,
-    "companions": 21,
+    "contacts": 92,
+    "companions": 22,
     "repeaters": 63,
     "roomServers": 7,
-    "floodRoutes": 91,
+    "floodRoutes": 92,
     "learnedPaths": 0,
-    "positionedContacts": 71
+    "positionedContacts": 72
   },
   "contacts": [
     {
@@ -64,6 +64,17 @@
       "lastModified": "2027-01-01T14:06:27Z",
       "mapLat": 40.0,
       "mapLon": -86.1,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "RENAGADE 1",
+      "type": "Companion",
+      "typeCode": 1,
+      "route": "Flood",
+      "lastAdvert": "2027-01-01T16:21:07Z",
+      "lastModified": "2027-01-01T16:21:07Z",
+      "mapLat": 33.9,
+      "mapLon": -112.1,
       "mapLocation": "Approximate"
     },
     {
