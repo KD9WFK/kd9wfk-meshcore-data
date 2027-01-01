@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2027-01-01T00:42:24.072764Z",
+  "updated": "2027-01-01T00:52:38.205904Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -56,6 +56,14 @@
       "mapLocation": "Approximate"
     },
     {
+      "name": "Wired_T9",
+      "type": "Companion",
+      "typeCode": 1,
+      "route": "Flood",
+      "lastAdvert": "2027-01-01T00:48:38Z",
+      "lastModified": "2027-01-01T00:48:42Z"
+    },
+    {
       "name": "IN.HAM.N9ZK_Noblesville",
       "type": "Repeater",
       "typeCode": 2,
@@ -98,14 +106,6 @@
       "mapLat": 40.0,
       "mapLon": -86.1,
       "mapLocation": "Approximate"
-    },
-    {
-      "name": "Wired_T9",
-      "type": "Companion",
-      "typeCode": 1,
-      "route": "Flood",
-      "lastAdvert": "2026-12-31T22:17:36Z",
-      "lastModified": "2026-12-31T22:17:44Z"
     },
     {
       "name": "LoRaX",
