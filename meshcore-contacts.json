@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2027-01-01T16:47:55.961937Z",
+  "updated": "2027-01-01T17:08:16.096149Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -53,6 +53,17 @@
       "lastModified": "2026-12-31T17:59:38Z",
       "mapLat": 40.0,
       "mapLon": -86.1,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "IN.HAM.MORSE_SOUTH",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2027-01-02T21:01:50Z",
+      "lastModified": "2027-01-01T17:02:43Z",
+      "mapLat": 40.1,
+      "mapLon": -86.0,
       "mapLocation": "Approximate"
     },
     {
@@ -630,17 +641,6 @@
       "lastAdvert": "2026-12-15T20:26:42Z",
       "lastModified": "2026-12-15T20:26:37Z",
       "mapLat": 40.0,
-      "mapLon": -86.0,
-      "mapLocation": "Approximate"
-    },
-    {
-      "name": "IN.HAM.MORSE_SOUTH",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2026-12-14T09:01:50Z",
-      "lastModified": "2026-12-13T05:03:02Z",
-      "mapLat": 40.1,
       "mapLon": -86.0,
       "mapLocation": "Approximate"
     },
