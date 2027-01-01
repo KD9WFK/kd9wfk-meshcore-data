@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2027-01-01T15:46:37.965722Z",
+  "updated": "2027-01-01T16:17:17.479254Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -63,6 +63,17 @@
       "lastAdvert": "2027-01-02T18:06:06Z",
       "lastModified": "2027-01-01T14:06:27Z",
       "mapLat": 40.0,
+      "mapLon": -86.1,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "Wired_T9",
+      "type": "Companion",
+      "typeCode": 1,
+      "route": "Flood",
+      "lastAdvert": "2027-01-01T16:13:07Z",
+      "lastModified": "2027-01-01T16:13:13Z",
+      "mapLat": 39.9,
       "mapLon": -86.1,
       "mapLocation": "Approximate"
     },
@@ -152,17 +163,6 @@
       "lastModified": "2027-01-01T01:15:18Z",
       "mapLat": 40.3,
       "mapLon": -85.8,
-      "mapLocation": "Approximate"
-    },
-    {
-      "name": "Wired_T9",
-      "type": "Companion",
-      "typeCode": 1,
-      "route": "Flood",
-      "lastAdvert": "2027-01-01T00:59:46Z",
-      "lastModified": "2027-01-01T00:59:54Z",
-      "mapLat": 39.9,
-      "mapLon": -86.1,
       "mapLocation": "Approximate"
     },
     {
