@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2027-01-01T09:08:11.771323Z",
+  "updated": "2027-01-01T09:23:34.475569Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -13,15 +13,26 @@
     "exactCoordinatesPublished": false
   },
   "summary": {
-    "contacts": 89,
+    "contacts": 90,
     "companions": 21,
-    "repeaters": 61,
+    "repeaters": 62,
     "roomServers": 7,
-    "floodRoutes": 89,
+    "floodRoutes": 90,
     "learnedPaths": 0,
-    "positionedContacts": 69
+    "positionedContacts": 70
   },
   "contacts": [
+    {
+      "name": "kd9bku rptr Ham",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2027-01-03T17:19:58Z",
+      "lastModified": "2027-01-01T09:21:03Z",
+      "mapLat": 40.0,
+      "mapLon": -86.1,
+      "mapLocation": "Approximate"
+    },
     {
       "name": "IN.HAM.146/Gray",
       "type": "Repeater",
