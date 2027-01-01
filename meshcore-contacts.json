@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2027-01-01T19:46:48.397569Z",
+  "updated": "2027-01-01T22:20:40.384002Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -23,23 +23,23 @@
   },
   "contacts": [
     {
+      "name": "IN.HAM.146/Gray",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2027-01-04T05:43:50Z",
+      "lastModified": "2027-01-01T21:50:37Z",
+      "mapLat": 40.0,
+      "mapLon": -86.1,
+      "mapLocation": "Approximate"
+    },
+    {
       "name": "kd9bku rptr Ham",
       "type": "Repeater",
       "typeCode": 2,
       "route": "Flood",
       "lastAdvert": "2027-01-03T17:19:58Z",
       "lastModified": "2027-01-01T09:21:03Z",
-      "mapLat": 40.0,
-      "mapLon": -86.1,
-      "mapLocation": "Approximate"
-    },
-    {
-      "name": "IN.HAM.146/Gray",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2027-01-03T05:43:50Z",
-      "lastModified": "2026-12-31T21:50:33Z",
       "mapLat": 40.0,
       "mapLon": -86.1,
       "mapLocation": "Approximate"
@@ -53,6 +53,17 @@
       "lastModified": "2026-12-31T17:59:38Z",
       "mapLat": 40.0,
       "mapLon": -86.1,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "Drew Repeater",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2027-01-03T01:10:03Z",
+      "lastModified": "2027-01-01T21:10:26Z",
+      "mapLat": 40.0,
+      "mapLon": -86.0,
       "mapLocation": "Approximate"
     },
     {
@@ -75,6 +86,28 @@
       "lastModified": "2027-01-01T14:06:27Z",
       "mapLat": 40.0,
       "mapLon": -86.1,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "Dem_Rpt01",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2027-01-01T21:05:21Z",
+      "lastModified": "2027-01-01T21:04:45Z",
+      "mapLat": 40.1,
+      "mapLon": -86.1,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "indianaiot.com",
+      "type": "Room Server",
+      "typeCode": 3,
+      "route": "Flood",
+      "lastAdvert": "2027-01-01T20:27:03Z",
+      "lastModified": "2027-01-01T20:27:09Z",
+      "mapLat": 40.0,
+      "mapLon": -86.0,
       "mapLocation": "Approximate"
     },
     {
@@ -155,17 +188,6 @@
       "mapLocation": "Approximate"
     },
     {
-      "name": "Dem_Rpt01",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2027-01-01T15:05:21Z",
-      "lastModified": "2027-01-01T15:04:47Z",
-      "mapLat": 40.1,
-      "mapLon": -86.1,
-      "mapLocation": "Approximate"
-    },
-    {
       "name": "Elwood Repeater - Tyner",
       "type": "Repeater",
       "typeCode": 2,
@@ -205,17 +227,6 @@
       "route": "Flood",
       "lastAdvert": "2026-12-31T20:35:58Z",
       "lastModified": "2026-12-31T20:36:05Z"
-    },
-    {
-      "name": "indianaiot.com",
-      "type": "Room Server",
-      "typeCode": 3,
-      "route": "Flood",
-      "lastAdvert": "2026-12-31T20:26:58Z",
-      "lastModified": "2026-12-31T20:27:08Z",
-      "mapLat": 40.0,
-      "mapLon": -86.0,
-      "mapLocation": "Approximate"
     },
     {
       "name": "IN.HAM.indianaiot.com",
@@ -585,17 +596,6 @@
       "mapLocation": "Approximate"
     },
     {
-      "name": "Drew Repeater",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2026-12-16T08:10:48Z",
-      "lastModified": "2026-12-16T08:09:30Z",
-      "mapLat": 40.0,
-      "mapLon": -86.0,
-      "mapLocation": "Approximate"
-    },
-    {
       "name": "JigoObserver 📩 👀",
       "type": "Repeater",
       "typeCode": 2,
@@ -649,8 +649,8 @@
       "type": "Companion",
       "typeCode": 1,
       "route": "Flood",
-      "lastAdvert": "2026-12-13T15:47:16Z",
-      "lastModified": "2026-12-13T15:51:20Z"
+      "lastAdvert": "2026-12-13T19:23:12Z",
+      "lastModified": "2027-01-01T21:19:56Z"
     },
     {
       "name": "in.mrn.hoop.ButlerTark",
