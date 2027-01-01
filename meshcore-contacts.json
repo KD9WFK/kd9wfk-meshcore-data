@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2027-01-01T16:37:45.420946Z",
+  "updated": "2027-01-01T16:47:55.961937Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -67,6 +67,17 @@
       "mapLocation": "Approximate"
     },
     {
+      "name": "IN.HAM.N9ZK_Noblesville",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2027-01-01T16:39:36Z",
+      "lastModified": "2027-01-01T16:39:39Z",
+      "mapLat": 40.0,
+      "mapLon": -86.1,
+      "mapLocation": "Approximate"
+    },
+    {
       "name": "RENAGADE 1",
       "type": "Companion",
       "typeCode": 1,
@@ -128,17 +139,6 @@
       "route": "Flood",
       "lastAdvert": "2027-01-01T13:45:25Z",
       "lastModified": "2027-01-01T13:44:56Z",
-      "mapLat": 40.0,
-      "mapLon": -86.1,
-      "mapLocation": "Approximate"
-    },
-    {
-      "name": "IN.HAM.N9ZK_Noblesville",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2027-01-01T13:39:32Z",
-      "lastModified": "2027-01-01T13:39:34Z",
       "mapLat": 40.0,
       "mapLon": -86.1,
       "mapLocation": "Approximate"
