@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2027-01-01T00:16:49.200158Z",
+  "updated": "2027-01-01T00:42:24.072764Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -56,6 +56,17 @@
       "mapLocation": "Approximate"
     },
     {
+      "name": "IN.HAM.N9ZK_Noblesville",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2027-01-01T00:38:03Z",
+      "lastModified": "2027-01-01T00:38:06Z",
+      "mapLat": 40.0,
+      "mapLon": -86.1,
+      "mapLocation": "Approximate"
+    },
+    {
       "name": "IN.HAM.Noblesville West",
       "type": "Repeater",
       "typeCode": 2,
@@ -95,17 +106,6 @@
       "route": "Flood",
       "lastAdvert": "2026-12-31T22:17:36Z",
       "lastModified": "2026-12-31T22:17:44Z"
-    },
-    {
-      "name": "IN.HAM.N9ZK_Noblesville",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2026-12-31T21:38:00Z",
-      "lastModified": "2026-12-31T21:38:03Z",
-      "mapLat": 40.0,
-      "mapLon": -86.1,
-      "mapLocation": "Approximate"
     },
     {
       "name": "LoRaX",
