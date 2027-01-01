@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2027-01-01T04:42:38.679124Z",
+  "updated": "2027-01-01T05:03:01.035286Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -823,8 +823,8 @@
       "type": "Repeater",
       "typeCode": 2,
       "route": "Flood",
-      "lastAdvert": "2024-11-19T10:52:34Z",
-      "lastModified": "2026-12-16T12:58:01Z"
+      "lastAdvert": "2024-12-05T02:52:34Z",
+      "lastModified": "2027-01-01T04:58:12Z"
     },
     {
       "name": "N9DAM T096",
