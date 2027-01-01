@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2027-01-01T12:17:02.388378Z",
+  "updated": "2027-01-01T13:38:38.480206Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -789,23 +789,23 @@
       "mapLocation": "Approximate"
     },
     {
+      "name": "CIARA_bulletins",
+      "type": "Room Server",
+      "typeCode": 3,
+      "route": "Flood",
+      "lastAdvert": "2026-03-13T17:04:07Z",
+      "lastModified": "2027-01-01T13:34:37Z",
+      "mapLat": 40.1,
+      "mapLon": -86.1,
+      "mapLocation": "Approximate"
+    },
+    {
       "name": "CCRB_family",
       "type": "Room Server",
       "typeCode": 3,
       "route": "Flood",
       "lastAdvert": "2026-03-13T16:00:08Z",
       "lastModified": "2027-01-01T11:43:50Z"
-    },
-    {
-      "name": "CIARA_bulletins",
-      "type": "Room Server",
-      "typeCode": 3,
-      "route": "Flood",
-      "lastAdvert": "2026-03-13T11:04:06Z",
-      "lastModified": "2027-01-01T07:34:41Z",
-      "mapLat": 40.1,
-      "mapLon": -86.1,
-      "mapLocation": "Approximate"
     },
     {
       "name": "MORSE Room Serv.Observe",
