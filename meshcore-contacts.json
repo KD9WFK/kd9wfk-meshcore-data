@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2027-01-01T00:52:38.205904Z",
+  "updated": "2027-01-01T00:57:46.641007Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -60,8 +60,8 @@
       "type": "Companion",
       "typeCode": 1,
       "route": "Flood",
-      "lastAdvert": "2027-01-01T00:48:38Z",
-      "lastModified": "2027-01-01T00:48:42Z"
+      "lastAdvert": "2027-01-01T00:54:08Z",
+      "lastModified": "2027-01-01T00:54:16Z"
     },
     {
       "name": "IN.HAM.N9ZK_Noblesville",
