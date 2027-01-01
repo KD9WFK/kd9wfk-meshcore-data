@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2027-01-01T07:41:12.419022Z",
+  "updated": "2027-01-01T07:46:22.388880Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -51,6 +51,17 @@
       "route": "Flood",
       "lastAdvert": "2027-01-02T06:06:06Z",
       "lastModified": "2027-01-01T02:06:30Z",
+      "mapLat": 40.0,
+      "mapLon": -86.1,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "IN.HAM.161&Carey 1w",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2027-01-01T07:45:25Z",
+      "lastModified": "2027-01-01T07:44:55Z",
       "mapLat": 40.0,
       "mapLon": -86.1,
       "mapLocation": "Approximate"
@@ -107,17 +118,6 @@
       "lastAdvert": "2027-01-01T03:05:21Z",
       "lastModified": "2027-01-01T03:04:51Z",
       "mapLat": 40.1,
-      "mapLon": -86.1,
-      "mapLocation": "Approximate"
-    },
-    {
-      "name": "IN.HAM.161&Carey 1w",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2027-01-01T01:45:25Z",
-      "lastModified": "2027-01-01T01:44:54Z",
-      "mapLat": 40.0,
       "mapLon": -86.1,
       "mapLocation": "Approximate"
     },
@@ -778,6 +778,14 @@
       "mapLocation": "Approximate"
     },
     {
+      "name": "CCRB_family",
+      "type": "Room Server",
+      "typeCode": 3,
+      "route": "Flood",
+      "lastAdvert": "2026-03-13T12:00:08Z",
+      "lastModified": "2027-01-01T07:43:50Z"
+    },
+    {
       "name": "CIARA_bulletins",
       "type": "Room Server",
       "typeCode": 3,
@@ -787,14 +795,6 @@
       "mapLat": 40.1,
       "mapLon": -86.1,
       "mapLocation": "Approximate"
-    },
-    {
-      "name": "CCRB_family",
-      "type": "Room Server",
-      "typeCode": 3,
-      "route": "Flood",
-      "lastAdvert": "2026-03-13T08:00:08Z",
-      "lastModified": "2027-01-01T03:43:50Z"
     },
     {
       "name": "MORSE Room Serv.Observe",
