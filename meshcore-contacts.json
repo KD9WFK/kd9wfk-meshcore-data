@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2027-01-01T00:57:46.641007Z",
+  "updated": "2027-01-01T01:07:56.305819Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -19,7 +19,7 @@
     "roomServers": 7,
     "floodRoutes": 87,
     "learnedPaths": 0,
-    "positionedContacts": 66
+    "positionedContacts": 67
   },
   "contacts": [
     {
@@ -60,8 +60,11 @@
       "type": "Companion",
       "typeCode": 1,
       "route": "Flood",
-      "lastAdvert": "2027-01-01T00:54:08Z",
-      "lastModified": "2027-01-01T00:54:16Z"
+      "lastAdvert": "2027-01-01T00:59:46Z",
+      "lastModified": "2027-01-01T00:59:54Z",
+      "mapLat": 39.9,
+      "mapLon": -86.1,
+      "mapLocation": "Approximate"
     },
     {
       "name": "IN.HAM.N9ZK_Noblesville",
