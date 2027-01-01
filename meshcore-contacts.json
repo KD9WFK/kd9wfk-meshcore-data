@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2027-01-01T01:07:56.305819Z",
+  "updated": "2027-01-01T01:18:06.710323Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -13,13 +13,13 @@
     "exactCoordinatesPublished": false
   },
   "summary": {
-    "contacts": 87,
+    "contacts": 88,
     "companions": 21,
-    "repeaters": 59,
+    "repeaters": 60,
     "roomServers": 7,
-    "floodRoutes": 87,
+    "floodRoutes": 88,
     "learnedPaths": 0,
-    "positionedContacts": 67
+    "positionedContacts": 68
   },
   "contacts": [
     {
@@ -53,6 +53,17 @@
       "lastModified": "2026-12-31T17:06:30Z",
       "mapLat": 40.0,
       "mapLon": -86.1,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "Elwood N 37 Repeater",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2027-01-01T01:15:10Z",
+      "lastModified": "2027-01-01T01:15:18Z",
+      "mapLat": 40.3,
+      "mapLon": -85.8,
       "mapLocation": "Approximate"
     },
     {
