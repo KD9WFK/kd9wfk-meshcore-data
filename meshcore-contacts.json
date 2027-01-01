@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2027-01-01T09:23:34.475569Z",
+  "updated": "2027-01-01T10:40:07.875424Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -67,6 +67,17 @@
       "mapLocation": "Approximate"
     },
     {
+      "name": "IN.HAM.N9ZK_Noblesville",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2027-01-01T10:39:29Z",
+      "lastModified": "2027-01-01T10:39:31Z",
+      "mapLat": 40.0,
+      "mapLon": -86.1,
+      "mapLocation": "Approximate"
+    },
+    {
       "name": "Dem_Rpt01",
       "type": "Repeater",
       "typeCode": 2,
@@ -84,17 +95,6 @@
       "route": "Flood",
       "lastAdvert": "2027-01-01T07:45:25Z",
       "lastModified": "2027-01-01T07:44:55Z",
-      "mapLat": 40.0,
-      "mapLon": -86.1,
-      "mapLocation": "Approximate"
-    },
-    {
-      "name": "IN.HAM.N9ZK_Noblesville",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2027-01-01T07:39:25Z",
-      "lastModified": "2027-01-01T07:39:28Z",
       "mapLat": 40.0,
       "mapLon": -86.1,
       "mapLocation": "Approximate"
