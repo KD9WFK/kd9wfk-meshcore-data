@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2027-01-02T09:06:36.687104Z",
+  "updated": "2027-01-02T12:27:33.683826Z",
   "homeNode": {
     "name": "KD9WFK",
     "device": "LILYGO LILY60",
@@ -13,15 +13,26 @@
     "exactCoordinatesPublished": false
   },
   "summary": {
-    "contacts": 96,
+    "contacts": 97,
     "companions": 25,
-    "repeaters": 64,
+    "repeaters": 65,
     "roomServers": 7,
-    "floodRoutes": 96,
+    "floodRoutes": 97,
     "learnedPaths": 0,
-    "positionedContacts": 73
+    "positionedContacts": 74
   },
   "contacts": [
+    {
+      "name": "IN.HAM.Fishers",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2027-01-04T20:21:40Z",
+      "lastModified": "2027-01-02T12:26:15Z",
+      "mapLat": 40.0,
+      "mapLon": -86.0,
+      "mapLocation": "Approximate"
+    },
     {
       "name": "IN.HAM.HWY32/PebleBrk.M",
       "type": "Repeater",
@@ -53,6 +64,17 @@
       "lastModified": "2027-01-01T09:21:03Z",
       "mapLat": 40.0,
       "mapLon": -86.1,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "IN.HAM.MORSE_SOUTH",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2027-01-03T15:01:50Z",
+      "lastModified": "2027-01-02T11:02:42Z",
+      "mapLat": 40.1,
+      "mapLon": -86.0,
       "mapLocation": "Approximate"
     },
     {
@@ -89,14 +111,47 @@
       "mapLocation": "Approximate"
     },
     {
-      "name": "IN.HAM.MORSE_SOUTH",
+      "name": "IN.HAM.Noblesville West",
       "type": "Repeater",
       "typeCode": 2,
       "route": "Flood",
-      "lastAdvert": "2027-01-02T21:01:50Z",
-      "lastModified": "2027-01-01T17:02:43Z",
+      "lastAdvert": "2027-01-02T12:13:50Z",
+      "lastModified": "2027-01-02T12:14:04Z",
       "mapLat": 40.1,
-      "mapLon": -86.0,
+      "mapLon": -86.1,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "IN.HAM.161&Carey 1w",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2027-01-02T10:45:25Z",
+      "lastModified": "2027-01-02T10:44:52Z",
+      "mapLat": 40.0,
+      "mapLon": -86.1,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "IN.HAM.N9ZK_Noblesville",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2027-01-02T10:39:58Z",
+      "lastModified": "2027-01-02T10:40:00Z",
+      "mapLat": 40.0,
+      "mapLon": -86.1,
+      "mapLocation": "Approximate"
+    },
+    {
+      "name": "IN.HAM.116/ELLER",
+      "type": "Repeater",
+      "typeCode": 2,
+      "route": "Flood",
+      "lastAdvert": "2027-01-02T09:27:12Z",
+      "lastModified": "2027-01-02T09:27:07Z",
+      "mapLat": 40.0,
+      "mapLon": -86.1,
       "mapLocation": "Approximate"
     },
     {
@@ -111,45 +166,12 @@
       "mapLocation": "Approximate"
     },
     {
-      "name": "IN.HAM.161&Carey 1w",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2027-01-02T07:45:25Z",
-      "lastModified": "2027-01-02T07:44:53Z",
-      "mapLat": 40.0,
-      "mapLon": -86.1,
-      "mapLocation": "Approximate"
-    },
-    {
-      "name": "IN.HAM.N9ZK_Noblesville",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2027-01-02T07:39:54Z",
-      "lastModified": "2027-01-02T07:39:57Z",
-      "mapLat": 40.0,
-      "mapLon": -86.1,
-      "mapLocation": "Approximate"
-    },
-    {
       "name": "KM05 L1",
       "type": "Companion",
       "typeCode": 1,
       "route": "Flood",
       "lastAdvert": "2027-01-02T05:50:58Z",
       "lastModified": "2027-01-02T05:51:04Z"
-    },
-    {
-      "name": "IN.HAM.Noblesville West",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2027-01-02T05:50:40Z",
-      "lastModified": "2027-01-02T05:50:55Z",
-      "mapLat": 40.1,
-      "mapLon": -86.1,
-      "mapLocation": "Approximate"
     },
     {
       "name": "in.ham.iot.testbed",
@@ -205,17 +227,6 @@
       "lastAdvert": "2027-01-02T01:29:48Z",
       "lastModified": "2027-01-02T01:33:50Z",
       "mapLat": 40.1,
-      "mapLon": -86.1,
-      "mapLocation": "Approximate"
-    },
-    {
-      "name": "IN.HAM.116/ELLER",
-      "type": "Repeater",
-      "typeCode": 2,
-      "route": "Flood",
-      "lastAdvert": "2027-01-02T00:27:11Z",
-      "lastModified": "2027-01-02T00:27:12Z",
-      "mapLat": 40.0,
       "mapLon": -86.1,
       "mapLocation": "Approximate"
     },
@@ -850,8 +861,8 @@
       "type": "Room Server",
       "typeCode": 3,
       "route": "Flood",
-      "lastAdvert": "2026-03-14T11:04:07Z",
-      "lastModified": "2027-01-02T07:34:38Z",
+      "lastAdvert": "2026-03-14T14:04:07Z",
+      "lastModified": "2027-01-02T10:34:39Z",
       "mapLat": 40.1,
       "mapLon": -86.1,
       "mapLocation": "Approximate"
